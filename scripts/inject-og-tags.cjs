@@ -53,14 +53,17 @@ const routes = fs.readdirSync(outDir).filter(f => {
 // Add root
 routes.unshift('')
 
-for (const route of routes) {
-    const htmlPath = route
-        ? path.join(outDir, route, 'index.html')
-        : path.join(outDir, 'index.html')
+const targets = routes.map(route => ({
+    route,
+    htmlPath: route ? path.join(outDir, route, 'index.html') : path.join(outDir, 'index.html'),
+    pageFile: routeToFile[route] || `${route}.tsx`,
+}))
+// Served for any path without a page; see scripts/generate-static-pages.sh
+targets.push({ route: '404', htmlPath: path.join(outDir, '404.html'), pageFile: 'not-found.tsx' })
 
+for (const { route, htmlPath, pageFile } of targets) {
     if (!fs.existsSync(htmlPath)) continue
 
-    const pageFile = routeToFile[route] || `${route}.tsx`
     const meta = extractOgMetadata(pageFile)
 
     const title = meta?.title || defaultTitle

@@ -16,7 +16,7 @@ Worker `epc-www` in the EPC Cloudflare account serves `embankment.org`, `www.` a
 **Important**: Always ask before building or deploying. Pushing to `main` deploys.
 
 - **Workers Builds** (GitHub `embankmentjc/www`): pushes to `main` run `pnpm run build:cf` and deploy; other branches get preview URLs (use these for testing changes before merging)
-- **Static assets** from `out-cf/`; the Worker runs first only for `/api/*` (signup, intake) and `/vision` (per-section OG stamping). Everything in `public/` is copied into `out-cf/` and publicly served, dotfiles included: never put credentials there
+- **Static assets** from `out-cf/`; the Worker runs first only for `/api/*` (signup, intake) and `/vision` (per-section OG stamping). Everything in `public/` is copied into `out-cf/` and publicly served, dotfiles included: never put credentials there. Paths with no page get `404.html` with a 404 status (`not_found_handling: "404-page"`), which renders `pages/not-found.tsx`; new routes must be added to `scripts/generate-static-pages.sh` or they'll 404 on direct load
 - **D1** `epc`: `signups` (every form submission) and `cc_tokens` (the Worker's Constant Contact token chain). Secrets `CC_CLIENT_ID`/`CC_CLIENT_SECRET`/`CC_LIST_ID` via `wrangler secret put`
 - **DNS**: Cloudflare zone `embankment.org` (moved from Turbify 2026-11-25); mail is still Turbify/Yahoo MX
 

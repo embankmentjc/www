@@ -29,4 +29,9 @@ for route in "${ROUTES[@]}"; do
   echo "Created $OUT_DIR/$route/index.html"
 done
 
-echo "Done - generated ${#ROUTES[@]} static pages"
+# Served with a 404 status for any path without a page (`not_found_handling: "404-page"` in wrangler.jsonc);
+# React Router's catch-all route renders pages/not-found.tsx.
+cp "$OUT_DIR/index.html" "$OUT_DIR/404.html"
+echo "Created $OUT_DIR/404.html"
+
+echo "Done - generated ${#ROUTES[@]} static pages + 404.html"

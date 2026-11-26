@@ -17,6 +17,7 @@ import EmbankmentOnMyMind from '../pages/embankment-on-my-mind'
 import McNairEcoArt from '../pages/mcnair-eco-art'
 import BotDrawing from '../pages/bot-drawing'
 import OgTest from '../pages/og-test'
+import NotFound from '../pages/not-found'
 
 export default function App() {
   return (
@@ -38,6 +39,7 @@ export default function App() {
       <Route path="/mcnair-eco-art" element={<McNairEcoArt />} />
       <Route path="/bot-drawing" element={<BotDrawing />} />
       <Route path="/og-test" element={<OgTest />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
     </>
   )

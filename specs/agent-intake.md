@@ -150,4 +150,4 @@ The goal is a second site getting this for the cost of configuration. **It stays
 [auth demo]: https://github.com/Open-Athena/auth/tree/main/demo
 [auth examples]: https://github.com/Open-Athena/auth/tree/main/examples/pages-functions
 [check-paths]: ../.github/scripts/check-paths.mjs
-[cf-migration]: cf-migration.md
+[cf-migration]: done/cf-migration.md

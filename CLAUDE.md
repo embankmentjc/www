@@ -11,7 +11,7 @@ This is the website for the Embankment Preservation Coalition, a Jersey City org
 
 ## Deployment
 
-Worker `epc-www` in the EPC Cloudflare account serves `embankment.org`, `www.` and `dev.` (custom domains in `wrangler.jsonc` `routes`; `dev.` is just another name for prod) and https://epc-www.ryan-b49.workers.dev. Entry `functions/worker.ts`. Cutover history: `specs/cf-migration.md`.
+Worker `epc-www` in the EPC Cloudflare account serves `embankment.org`, `www.` and `dev.` (custom domains in `wrangler.jsonc` `routes`; `dev.` is just another name for prod) and https://epc-www.ryan-b49.workers.dev. Entry `functions/worker.ts`. Cutover history: `specs/done/cf-migration.md`.
 
 **Important**: Always ask before building or deploying. Pushing to `main` deploys.
 
@@ -32,7 +32,7 @@ pnpm cf:deploy           # build + wrangler deploy (prod; normally Workers Build
 - `VITE_SITE_URL` controls the domain in OG meta tags and other absolute URLs; it defaults to `https://embankment.org`
 
 ### Old shared host (Holistic)
-The site used to be rsynced to a Holistic shared host (SSH alias `epc`, pinned to 192.195.68.148 since `embankment.org` now resolves to Cloudflare). It still serves its last deploy, including the PHP signup handler, to anything with stale DNS, until it's shut down. `./epc logs` reads its logs.
+Retired 2026-11-26: the site used to be rsynced to a Holistic shared host. Its home dir is archived on the NAS (`nas:/mnt/user/backups/epc/holistic-2026-11-26.tar.gz`, includes the 2012 Drupal site and old mail), and its `signups.log` is in D1 (`cc_status = 'backfilled'`).
 
 ## Forms
 
@@ -132,17 +132,12 @@ Python CLI at `scripts/epc/` with symlink `./epc` at repo root. Uses `uv` for de
 
 ./epc cc seed-d1 FILE     # Copy a token file's chain into D1 cc_tokens (for the Worker)
 
-# Old shared host's logs (until it's shut down)
-./epc logs list           # List available logs
-./epc logs tail access    # Tail access log
-./epc logs tail signups -f  # Follow signups log
-./epc logs grep access "pattern"  # Search log
-./epc logs errors         # Show recent 4xx/5xx errors
-./epc logs signups        # Show recent signups
-./epc logs backfill-d1    # Copy its signups.log into D1 signups (idempotent)
+# Cloudflare DNS (embankment.org zone)
+./epc dns list            # List records
+./epc dns rm NAME...      # Delete all records with these names (`-n`: dry run; `@` = apex, `*` = wildcard)
 ```
 
-**Requirements**: `CC_CLIENT_ID` and `CC_CLIENT_SECRET` env vars for CC commands (set in `.envrc`).
+**Requirements**: `CC_CLIENT_ID` and `CC_CLIENT_SECRET` for `cc`, `CLOUDFLARE_API_TOKEN` for `dns` (set in `.envrc`).
 
 ## Known Issues & Gotchas
 

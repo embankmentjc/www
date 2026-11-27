@@ -99,7 +99,7 @@ export async function refreshTokens(env: CcEnv, refreshToken: string): Promise<T
 export async function getAccessToken(env: CcEnv): Promise<string | null> {
     const tokens = await readTokens(env.DB)
     if (!tokens) {
-        console.error("CC: no tokens in D1; seed the cc_tokens row (see specs/cf-migration.md)")
+        console.error("CC: no tokens in D1; seed the cc_tokens row (see CLAUDE.md "Forms")")
         return null
     }
     if (tokens.expires_at >= now() + REFRESH_WINDOW_SECS) {

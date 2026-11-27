@@ -4,7 +4,7 @@
 import click
 
 from .cc import cc
-from .logs import logs
+from .dns import dns
 
 
 @click.group()
@@ -14,7 +14,7 @@ def cli():
 
 
 cli.add_command(cc)
-cli.add_command(logs)
+cli.add_command(dns)
 
 
 if __name__ == "__main__":

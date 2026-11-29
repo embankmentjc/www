@@ -197,7 +197,7 @@ export default function Body() {
                     title={"News + Events"}
                     subtitle={"Get up to date on the Harsimus Branch and Embankment news and events - then help us write the next chapter!"}
                     img={"/images/NEWS-BANNER.jpg"}
-                    btn1={{ text: "Upcoming Events", href: `#${events2026}`, }}
+                    btn1={{ text: "2026 Events", href: `#${events2026}`, }}
                     btn2={{ text: "Become a Member!", href: `/involved#${becomeMemberId}`, }}
                 />
             }

@@ -13,26 +13,17 @@ export function Events2025() {
         <H4 id={"annual-meeting"}>Embankment Coalition Annual Meeting</H4>
         <div className={css.date}>Sunday, October 12th | 7-9pm</div>
         <div className={css.location}>Grace Church Van Vorst, 39 Erie St (entrance on 2nd St), Jersey City</div>
-        <div className={css.sub}><A href={"mailto:embankmentjc@gmail.com?subject=RSVP for Annual Meeting"}>Email your RSVP to embankmentjc@gmail.com</A></div>
         <div className={css.description}>
-          <p>Join us for updates on settlement negotiations status, unveiling of new park designs, and preparation for the November City Council meeting.</p>
-          <p><strong>Agenda:</strong></p>
-          <ul style={{ listStyle: "none", paddingLeft: 0 }}>
-            <li>• Update on settlement negotiations status</li>
-            <li>• Unveiling of new park designs</li>
-            <li>• Preparation for November City Council meeting</li>
-            <li>• Discussion of next steps and how you can help</li>
-          </ul>
+          <p>Members and supporters gathered for an update on the settlement negotiations, the unveiling of new park designs, and preparation for the November City Council vote.</p>
         </div>
       </div>
       <div className={css.event}>
-        <H4 id={"council-meeting"}>Critical City Council Meeting on Embankment Settlement</H4>
+        <H4 id={"council-meeting"}>City Council Approves the Embankment Settlement</H4>
         <div className={css.date}>Wednesday, November 12th | 6pm</div>
         <div className={css.location}>City Hall, Jersey City</div>
         <div className={css.description}>
-          <p>The City Council will vote on ordinances related to the Embankment litigation settlement. This is a critical moment for the future of the Embankment.</p>
-          <p><strong>We need community members to attend and speak before the vote.</strong> Your voice matters in preserving this historic resource and creating the green corridor our city needs.</p>
-          <p>The potential settlement includes a residential tower, city right-of-way easement, park on Block 2, and other public benefits.</p>
+          <p>After two decades of litigation, the City Council unanimously approved the Embankment settlement. Supporters packed the Council chambers, lining up to speak before the vote.</p>
+          <p>The settlement includes a residential tower, a city right-of-way easement, a park on Block 2, and other public benefits. <A href="/news#settlement-council-mtng-2025">More in our news feed</A>.</p>
         </div>
       </div>
     </div>

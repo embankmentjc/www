@@ -261,7 +261,7 @@ export default function McNairEcoArt() {
                 </p>
                 <p className={css.credits}>
                     <strong>Embankment Preservation Coalition</strong><br />
-                    Katy Lyness, Betty Bodman, Maureen Crowley, Peter Delman, Jennifer Meyer, Jessica Constantine
+                    Katy Lyness, Betty Bodman, Maureen Crowley, Peter Delman, Jennifer Meyer, Jessica Costantine
                 </p>
                 <p className={css.credits}>
                     <strong>Competition Judges</strong><br />

@@ -57,41 +57,119 @@ export type NewsItem = {
     children?: ReactNode
 }
 
+const flickrAnnualMtng2026 = "https://www.flickr.com/photos/lensepix/albums/72177720336783871/"
+
 export const newsItems: NewsItem[] = [
     {
-        id: "settlement-council-mtng-2025",
-        title: "Critical City Council Meeting on Embankment Settlement",
-        date: "2025-11-12",
-        description: "Wednesday, November 12, 6pm at City Hall",
+        id: "annual-mtng-2026",
+        title: "Annual Meeting 2026: A Year of Progress",
+        date: "2026-11-15",
+        description: "Sunday, November 15, 2026 | Grace Church Van Vorst",
+        src: "/images/2026-renders/sm/Blocks_3-6_Forest_Trail_Fall.jpg",
+        alt: "Render of the Forest Conservation Trail in fall",
+        href: "/vision#phase-1",
         children: <>
-            <p>The City Council will vote on ordinances related to the Embankment litigation settlement. This is a critical moment for the future of the Embankment.</p>
-            <p><strong>We need community members to attend and speak before the vote.</strong> Your voice matters in preserving this historic resource and creating the green corridor our city needs.</p>
-            <p>The potential settlement includes a residential tower, city right-of-way easement, park on Block 2, and other public benefits. Come learn more and make your voice heard.</p>
+            <p>The Embankment Coalition marked its 28th anniversary with a well-attended Annual Members Meeting at Grace Church Van Vorst. Our volunteer design team presented designs for the first two blocks of park and trail, <a href={"/vision#phase-1"}>Phase 1</a>, planned for construction in 2027, including new fall renders. We outlined the steps ahead as the Coalition transitions to a conservancy for the long-envisioned park and trail, and celebrated the community that brought us this far.</p>
+            <p><a target={"_blank"} href={flickrAnnualMtng2026}><strong>See photos from the meeting</strong></a> (Lenny Spiro)</p>
+        </>,
+    },
+    {
+        id: "pages-in-the-park-2026",
+        title: "Pages in the Park",
+        date: "2026-09-05",
+        description: "Saturday, September 5 | Van Vorst Park",
+        children: <>
+            <p>The Embankment Coalition's Jenny Meyer, Katy Lyness, and Betty Bodman shared information about the future Embankment park and trail, a segment of the East Coast Greenway's off-road route through Jersey City, at a sold-out outdoor reading party hosted by the Jersey City Free Public Library and Reading Rhythms in Van Vorst Park.</p>
+        </>,
+    },
+    {
+        id: "loreal-citizens-day-2026",
+        title: "Thank You to L'Oréal Employees",
+        date: "2026-06-18",
+        children: <>
+            <p>Around twenty L'Oréal employees turned out on the company's Citizens Day to landscape the Historic Jersey City and Harsimus Cemetery. For the second year in a row, they picked up trash, pruned trees, and mowed grass. The workday was organized by the East Coast Greenway Alliance and the Embankment Preservation Coalition.</p>
+        </>,
+    },
+    {
+        id: "senses-walks-2026",
+        title: "Banking on Our Senses: Embankment Walks with Dr. Jarome Ali",
+        date: "2026-06-27",
+        dateStr: "16 May + 27 Jun 2026",
+        children: <>
+            <p>Cities are an assault of sights and sounds, and the Embankment offers a break from our dense urban landscape, sensory as well as physical. On two walks along the Embankment, evolutionary biologist Dr. Jarome R. Ali, a postdoctoral researcher at New York University, Jersey City resident, and Coalition volunteer, shared his insights on how humans and other species perceive the world: vision in May, and sound in June.</p>
+        </>,
+    },
+    {
+        id: "jersey-digs-2026",
+        title: "Inside the Plan to Preserve Jersey City's Sixth Street Embankment Ecosystem",
+        date: "2026-05-08",
+        pretitle: { title: <ReadArticle href={"https://jerseydigs.com/jersey-city-sixth-street-embankment-ecosystem/"} text={"Jersey Digs"} />, icon: "newspaper" },
+        href: "https://jerseydigs.com/jersey-city-sixth-street-embankment-ecosystem/",
+        children: <>
+            <p>Jersey Digs looks at the Coalition's design team, led by Sean A. Gallagher, and the research behind its "light touch" approach to preserving the Embankment's forest.</p>
+        </>,
+    },
+    {
+        id: "earth-day-2026",
+        title: "Earth Day 2026",
+        date: "2026-05-02",
+        description: "Saturday, May 2 | 11am - 3pm at Lincoln Park",
+        children: <>
+            <p>The Embankment Coalition joined the Jersey City Parks Coalition tents at the Hudson County Improvement Authority's Earth Day event, "Our Future, Our Home," on the Fountain Lawn at Lincoln Park.</p>
+        </>,
+    },
+    {
+        id: "imur-exhibition-2026",
+        title: "From Vision to Reality: The Embankment Now",
+        date: "2026-04-11",
+        dateStr: "11–26 Apr 2026",
+        description: "IMUR Gallery, 67 Greene Street",
+        href: "/2026-events#imur-exhibition",
+        children: <>
+            <p>IMUR Gallery and the Embankment Coalition presented an exhibition of designs for the two easternmost blocks of the Embankment, accompanied by original art inspired by the site. The April 11 opening brought out Coalition members, supporters, elected officials including Mayor James Solomon, nonprofit allies, and the general public, in a celebratory mood after decades of community effort.</p>
+            <p>Sean A. Gallagher and Jake Lefeber gave a design talk on April 18, and Dr. Frank Gallagher of Rutgers closed the exhibition on April 26 with "From Rails to Plants: A Walk through Post-Industrial Ecology," presenting findings from an ongoing ecological study of the Embankment.</p>
+            <p>Read Tris McCall's review in the <a target={"_blank"} href={"https://jcitytimes.com/gallery-show-gives-a-glimpse-of-the-sixth-street-embankment-to-come/"}>Jersey City Times</a>.</p>
+        </>,
+    },
+    {
+        id: "design-meetings-2026",
+        title: "Community Design Meetings for Blocks 1 and 2",
+        date: "2026-03-24",
+        dateStr: "12–24 Mar 2026",
+        children: <>
+            <p>Jersey City's Infrastructure and Sustainability staff held four public meetings on park and trail design for the two easternmost blocks of the Embankment: a right-of-way on Block 1 (Marin to Manila) and the public park and trail on Block 2 (Manila to Erie). Designs that resulted from discussions among City, Embankment Coalition, and developer representatives were presented, and the public's feedback and ideas were collected.</p>
+            <p>Meetings were hosted with the Jersey City Parks Coalition (March 12), the Shade Tree Committee (March 16), and the Environmental Commission (March 17), followed by an in-person session at City Hall on March 24. These blocks are the first to be developed, and will set the tone for the rest of the public park and trail along the Harsimus Branch.</p>
+        </>,
+    },
+    {
+        id: "stb-abandonment-2026",
+        title: "Federal Decision Clears the Way for the Settlement",
+        date: "2026-03-03",
+        children: <>
+            <p>The federal Surface Transportation Board issued an expected decision authorizing Conrail's abandonment of the Harsimus Branch, an action necessary before the settlement can be implemented. Conrail has a year to complete the abandonment.</p>
+            <p>Read more in the <a target={"_blank"} href={"https://jcitytimes.com/plan-for-embankment-to-move-ahead-as-federal-agency-lifts-stay/"}>Jersey City Times</a>.</p>
+        </>,
+    },
+    {
+        id: "settlement-council-mtng-2025",
+        title: "City Council Approves the Embankment Settlement",
+        date: "2025-11-12",
+        children: <>
+            <p>After two decades of litigation, the Jersey City Municipal Council unanimously approved the Embankment settlement. Supporters packed the Council chambers, lining up to let the Council know what the Embankment means to them, the city, and the region.</p>
+            <p>Under the settlement, signed by the Coalition with its litigation allies, the City of Jersey City and the Rails to Trails Conservancy, the easternmost block will be developed with a residential tower and a 30-foot public right-of-way, and the City will receive the Embankment's western blocks, including the "floating forest", for a public park and trail.</p>
+            <p>Press: <a target={"_blank"} href={"https://hudsoncountyview.com/jersey-city-council-passes-embankment-settlement-after-decades-of-litigation/"}>Hudson County View</a>, <a target={"_blank"} href={"https://jcitytimes.com/after-20-year-legal-fight-city-council-green-lights-sixth-street-embankment-deal/"}>Jersey City Times</a>, <a target={"_blank"} href={"https://www.nj.com/news/2025/11/nj-is-finally-getting-its-version-of-nycs-elevated-high-line-park.html"}>NJ.com</a>, <a target={"_blank"} href={"https://www.tapinto.net/towns/jersey-city/sections/green/articles/jersey-city-council-takes-historic-step-toward-transforming-sixth-street-embankment-into-public-greenway"}>TAPinto</a></p>
         </>,
     },
     {
         id: "annual-mtng-2025",
         title: "Embankment Coalition Annual Meeting 2025",
         date: "2025-10-12",
-        description: "Sunday, October 12, 7-9pm",
+        description: "Sunday, October 12, 7-9pm | Grace Church Van Vorst",
         center: true,
         src: "/images/embankment-annual-mtng-img.jpeg",
         alt: "Oblique aerial view of the embankment",
-        href: registerUrl,
         children: <>
-            <ul style={{ listStyle: "none", paddingLeft: 0 }}>
-                <li>Sunday, October 12, 2025, 7-9pm</li>
-                <li><a target={"_blank"} href={"https://www.gracevanvorst.org/"}>Grace Church Van Vorst</a></li>
-                <li><a target={"_blank"} href={"https://maps.app.goo.gl/fJRv7b81QBir98Fm7"}>39 Erie St, Jersey City, NJ (enter on 2nd Street)</a></li>
-            </ul>
-            <p><a target={"_blank"} href={registerUrl}><strong>Click to email your RSVP</strong></a> or email: embankmentjc@gmail.com</p>
-            <ul style={{ listStyle: "none", paddingLeft: 0 }}>
-                <li><strong>Join us for:</strong></li>
-                <li>• Update on settlement negotiations status</li>
-                <li>• Unveiling of new park designs</li>
-                <li>• Preparation for November City Council meeting</li>
-                <li>• Discussion of next steps and how you can help</li>
-            </ul>
+            <p>Members and supporters gathered for an update on the settlement negotiations, the unveiling of new park designs, and preparation for the November City Council vote.</p>
         </>,
     },
     {
@@ -99,14 +177,14 @@ export const newsItems: NewsItem[] = [
         title: "Embankment Settlement Negotiations Update",
         date: "2025-10-04",
         children: <>
-            <p>Ongoing negotiations between the Embankment Coalition and Jersey City regarding eight Embankment parcels are progressing. The potential settlement includes:</p>
+            <p>Negotiations between the Embankment Coalition and Jersey City regarding eight Embankment parcels progressed toward a settlement including:</p>
             <ul>
                 <li>A residential tower on one parcel</li>
                 <li>City right-of-way easement for public access</li>
                 <li>Public park development on Block 2</li>
                 <li>Additional community benefits</li>
             </ul>
-            <p>This represents years of advocacy work to preserve this historic resource while meeting the city's development needs. Stay tuned for updates at our upcoming Annual Meeting on October 12.</p>
+            <p>This represented years of advocacy work to preserve this historic resource while meeting the city's development needs. The City Council <a href={"#settlement-council-mtng-2025"}>approved the settlement</a> on November 12.</p>
         </>,
     },
     {

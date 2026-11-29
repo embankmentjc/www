@@ -173,7 +173,7 @@ export default function Body() {
                 <p>Preparation to promote wide and deep public input into park design, once property is acquired</p>
                 <p>Presentation of objector's case before the Zoning Board of Adjustment that resulted in denial of demolition permits for the Embankment</p>
                 <p>Pursuit of historic and environmental protections provided by federal railway abandonment law</p>
-                <p>Litigant, with allies City of Jersey City and Rails to Trails Conservancy, over status of Harsimus Branch. Our claim that the Harsimus Branch is a regulated rail line with protections for the public interest prevailed in federal courts. All litigants are now poised to settle the litigation, subject to government approvals.</p>
+                <p>Litigant, with allies City of Jersey City and Rails to Trails Conservancy, over status of Harsimus Branch. Our claim that the Harsimus Branch is a regulated rail line with protections for the public interest prevailed in federal courts. In November 2025 the Jersey City Council approved a settlement of the litigation, and in March 2026 the federal Surface Transportation Board authorized abandonment of the line, clearing the way for the transfer of Embankment land to the City.</p>
             </Paragraphs>
 
             <ParallaxSection1 title={<a href="involved">Become a Member!</a>} img={"/images/NEWS-BANNER.jpg"} />

@@ -132,6 +132,7 @@ export default function Body() {
 
       <ConceptSection id={"rest-and-research"} title={"Rest and Research Area"} images={[
         { src: "/images/2026-renders/sm/Block_2_Rest_and_Research.jpg", lightboxSrc: "/images/2026-renders/Block_2_Rest_and_Research.jpg", alt: "Rest and Research Area, with seating made from salvaged Embankment stones", caption: "Rest and Research Area, with seating made from salvaged Embankment stones. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+        { src: "/images/2026-renders/sm/Block_2_Rest_and_Research_Fall.jpg", lightboxSrc: "/images/2026-renders/Block_2_Rest_and_Research_Fall.jpg", alt: "The Rest and Research Area in fall", caption: "The Rest and Research Area in fall. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
       ]}>
         <p>Further along the boardwalk, a quiet rest area will provide a place for reflection alongside a dedicated ecological research zone. Rutgers University will continue research into the Embankment ecosystem. Historic stones salvaged from the Embankment walls will be reused as seating, connecting visitors to the site’s industrial past.</p>
       </ConceptSection>
@@ -150,6 +151,7 @@ export default function Body() {
         <hr className="divider bg-mantis" />
       </>} images={[
         { src: "/images/2026-renders/sm/Blocks_3-6_Forest_Trail.jpg", lightboxSrc: "/images/2026-renders/Blocks_3-6_Forest_Trail.jpg", alt: "Forest Conservation Trail through Blocks 3–6", caption: "Forest Conservation Trail through Blocks 3–6. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+        { src: "/images/2026-renders/sm/Blocks_3-6_Forest_Trail_Fall.jpg", lightboxSrc: "/images/2026-renders/Blocks_3-6_Forest_Trail_Fall.jpg", alt: "The Forest Conservation Trail in fall", caption: "The Forest Conservation Trail in fall. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
       ]}>
         <p>The Coalition envisions Blocks 3 through 6 as protected forest landscapes focused on habitat conservation and passive public recreation.</p>
         <p>A winding trail will allow visitors to experience the forest while minimizing disturbance to its natural ecology. Along the way, visitors will encounter places to pause, observe wildlife, and experience the changing light, birdsong, and forest canopy, offering a quiet refuge from the surrounding city.</p>

@@ -44,6 +44,7 @@ function Donate() {
                             <input type="image" src="/images/secure.jpg" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
                             <img alt={"Paypal tracking pixel"} src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1" />
                         </form>
+                        <p className="offset-top-20">or send a check made out to <em>Embankment Preservation Coalition</em> to Treasurer, 263 5th St, Jersey City, NJ 07302</p>
                     </div>
                 </div>
             </div>
@@ -221,7 +222,7 @@ function MembershipOptions() {
     return (
         <Section id={becomeMemberId} title={<h1> Become a Member!</h1>}>
             <p>Members are the bedrock of the Coalition. Please join us today.</p>
-            <p>Select a membership level below or if you prefer to mail your membership paperwork <a href="/images/membership2025.pdf" target="_blank"><span className="font-weight-bold">Click Here</span></a>.</p>
+            <p>Select a membership level below and pay dues online or, if you prefer to mail your member form and check, <a href="/images/membership2025.pdf" target="_blank"><span className="font-weight-bold">Click Here</span></a>.</p>
             <div className="row">
                 <div className="col-xl-12 offset-top-34">
                     <div style={{

@@ -1,0 +1,18 @@
+{
+  "path": "/og-test",
+  "label": "Link Previews",
+  "img": "/images/HOME-SLIDER1.jpg",
+  "sections": [
+    { "id": "pages", "title": "Pages", "desc": "Each page's own link preview: Home, Our Vision, About, News, Get Involved, and Embankment NOW." },
+    { "id": "home", "title": "Home sections", "img": "/images/HOME-BOTTOM.jpg", "desc": "Every section of /, each with its own link and preview card.", "aliases": ["home-sections"] },
+    { "id": "about", "title": "/about sections", "img": "/images/VISION-HISTORY.jpg", "desc": "Every section of /about, each with its own link and preview card.", "aliases": ["about-sections"] },
+    { "id": "vision", "title": "/vision sections", "img": "/images/NEWS-BANNER.jpg", "desc": "Every section of /vision, each with its own link and preview card.", "aliases": ["vision-sections"] },
+    { "id": "news", "title": "/news sections", "img": "/images/2026-renders/Phase_1_Site_Plan.jpg", "desc": "Every section of /news, each with its own link and preview card.", "aliases": ["news-sections"] },
+    { "id": "involved", "title": "/involved sections", "img": "/images/INVOLVED_VOLUNTEER.jpg", "desc": "Every section of /involved, each with its own link and preview card.", "aliases": ["involved-sections"] },
+    { "id": "2026-events", "title": "/2026-events sections", "img": "/images/2026-renders/Phase_1_Site_Plan.jpg", "desc": "Every section of /2026-events, each with its own link and preview card.", "aliases": ["2026-events-sections"] },
+    { "id": "2025-events", "title": "/2025-events sections", "img": "/images/embankment-annual-mtng-img.jpeg", "desc": "Every section of /2025-events, each with its own link and preview card.", "aliases": ["2025-events-sections"] },
+    { "id": "2024-events", "title": "/2024-events sections", "img": "/images/NEWS-BANNER.jpg", "desc": "Every section of /2024-events, each with its own link and preview card.", "aliases": ["2024-events-sections"] },
+    { "id": "mcnair-eco-art", "title": "/mcnair-eco-art sections", "img": "/images/eco-art/awards/best-in-show-chougule-beneath-the-lilies.jpg", "desc": "Every section of /mcnair-eco-art, each with its own link and preview card.", "aliases": ["mcnair-eco-art-sections"] },
+    { "id": "newsletter", "title": "/newsletter sections", "img": "/images/NEWS-SUBSCRIBE.jpg", "desc": "Every section of /newsletter, each with its own link and preview card.", "aliases": ["newsletter-sections"] }
+  ]
+}

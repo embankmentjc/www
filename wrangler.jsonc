@@ -29,7 +29,9 @@
       "/mcnair-eco-art",
       "/mcnair-eco-art/",
       "/newsletter",
-      "/newsletter/"
+      "/newsletter/",
+      "/og-test",
+      "/og-test/"
     ]
   },
   "routes": [

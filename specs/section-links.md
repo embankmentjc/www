@@ -8,7 +8,7 @@ Generalize `/vision`'s per-section links (`?s=<id>`, scroll spy, Worker-stamped 
 - **Spy**: `Page` runs `useSectionSpy` for its path's registry (`?s=<id>`, aliases adopt old `#ids`); `ScrollToHash` skips pages that have one.
 - **Worker**: any registered path, `GET` with a known `?s=`, gets its title / description / `og:image` / `og:url` stamped (`functions/_lib/sectionOg.ts`). `run_worker_first` lists the registered paths.
 - **Cards**: `scripts/section-og.py` → `public/images/og/<key>/<id>.jpg` (`og/home/` for `/`), re-rendering only stale cards.
-- **Index**: `/og-test` lists every page's cards, grouped by page.
+- **Index**: `/og-test` lists every page's cards, grouped by page; each group is a section (`/og-test?s=<key>`).
 - **Completeness test**: render every routed page (vitest, jsdom) and require its anchors (empty `span[id]` anchor spans, `section[id]`, `a[id]`) to be unique and equal its registry ids in order, aliases aside; plus a card per section, existing images, and `run_worker_first` coverage.
 
 ## Slugs
@@ -18,7 +18,7 @@ Short ids replace the `home-section-*` / `about-section-*` ones; the old ids sta
 ## Status
 
 - [x] Registry + Worker + spy + cards + `/og-test`, generalized from `/vision`
-- [x] Pages: home, about, vision, news, involved, 2024–2026 events, mcnair-eco-art (anchors added), newsletter; 132 sections. `/now`, `/bot-drawing`, `/embankment-on-my-mind` are single-section pages; `/mayoral-2025` (a past event's page) has no anchors
+- [x] Pages: home, about, vision, news, involved, 2024–2026 events, mcnair-eco-art (anchors added), newsletter, and `/og-test` itself (one section per page group); 143 sections. `/now`, `/bot-drawing`, `/embankment-on-my-mind` are single-section pages; `/mayoral-2025` (a past event's page) has no anchors
 - [x] Completeness test (`pages/sections/sections.test.tsx`), and `pnpm sections:sync` to draft registries from rendered pages
 - [x] Verified locally
 - [ ] Deployed

@@ -12,6 +12,7 @@ import events2025 from "./2025-events.json"
 import events2024 from "./2024-events.json"
 import mcnairEcoArt from "./mcnair-eco-art.json"
 import newsletter from "./newsletter.json"
+import ogTest from "./og-test.json"
 
 export type Section = {
   id: string
@@ -55,6 +56,7 @@ const registries: Record<string, PageSectionsJson> = {
   "2024-events": events2024,
   "mcnair-eco-art": mcnairEcoArt,
   newsletter,
+  "og-test": ogTest,
 }
 
 export const sectionPages: PageSections[] = Object.entries(registries).map(([key, page]) => ({

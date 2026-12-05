@@ -6,6 +6,7 @@ import { ogMetadata as aboutMetadata } from "./about";
 import { ogMetadata as newsMetadata } from "./news";
 import { ogMetadata as involvedMetadata } from "./involved";
 import { ogMetadata as nowMetadata } from "./now";
+import { H2 } from "@rdub/base/heading";
 import { sectionHref, sectionOgImage, sectionPages } from "./sections";
 
 const pages = [
@@ -108,13 +109,14 @@ export default function OGTestPage() {
                         These are mock social media previews showing how links will appear when shared on platforms like Signal, WhatsApp, Facebook, Twitter, etc.
                     </p>
 
+                    <H2 id="pages" style={{ margin: '40px 0 10px' }}>Pages</H2>
                     {pages.map(page => (
                         <OGPreview key={page.path} {...page} />
                     ))}
 
-                    {sectionPages.map(page => (
+                    {sectionPages.filter(page => page.key !== "og-test").map(page => (
                         <div key={page.key}>
-                            <h2 id={`${page.key}-sections`} style={{ margin: '40px 0 10px' }}>{page.path === '/' ? 'Home' : page.path} sections</h2>
+                            <H2 id={page.key} style={{ margin: '40px 0 10px' }}>{`${page.path === '/' ? 'Home' : page.path} sections`}</H2>
                             <p style={{ marginBottom: '30px', fontSize: '14px', color: '#999' }}>
                                 Each section has its own link (<code>{page.path}?s=…</code>), which the page keeps current as you scroll. Shared, each link previews with its section's card.
                             </p>

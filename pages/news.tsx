@@ -21,7 +21,7 @@ export const ogMetadata = {
 
 function NewsletterSubscribe() {
     return (
-        <section id="news-section-subscribe" className="section parallax-container context-light" style={{ backgroundImage: 'url(/images/NEWS-SUBSCRIBE.jpg)', backgroundAttachment: 'fixed', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+        <section id="subscribe" className="section parallax-container context-light" style={{ backgroundImage: 'url(/images/NEWS-SUBSCRIBE.jpg)', backgroundAttachment: 'fixed', backgroundSize: 'cover', backgroundPosition: 'center' }}>
             <div className="parallax-content section-98 section-md-110 bg-overlay-white">
                 <div className="container">
                     <h1>Subscribe to Our Newsletter</h1>
@@ -158,7 +158,7 @@ function Connect() {
                         <ConnectItem
                             title={"Request a Presentation"}
                             href={"mailto:embankmentJC@gmail.com"}
-                            id={"connect"}
+                            id={"presentations"}
                             subtitle={"Location: Zoom Meeting | Time: 7:00-8:00pm"}
                             img={{ src: "/images/ABOUT-6TH.jpg", alt: "Old aerial photo of Jersey City, 6th St. highlighted", }}
                             footer={
@@ -205,7 +205,7 @@ export default function Body() {
             <UpcomingEvents />
             <NewsFeed />
             <NewsletterSubscribe />
-            <Banner id={"news-section-connect"} title={"Get in Touch"} icon={"email"} />
+            <Banner id={"contact"} title={"Get in Touch"} icon={"email"} />
             <Connect />
             <ParallaxSection1
                 title={<a href={`/involved#${becomeMemberId}`}>Become a Member!</a>}

@@ -1,0 +1,14 @@
+{
+  "path": "/",
+  "label": "",
+  "img": "/images/HOME-SLIDER1.jpg",
+  "sections": [
+    { "id": "what", "title": "What is the Harsimus Branch and Embankment?", "desc": "The Harsimus Branch is a mile-long rail corridor in Jersey City. Its massive stone Embankment grew lush meadows and forest on top after freight service ended.", "aliases": ["home-section-what"] },
+    { "id": "now", "title": "Embankment NOW", "img": "/images/HOME-BOTTOM.jpg", "desc": "Help make the Embankment vision a reality." },
+    { "id": "historic", "title": "The Historic Embankment", "img": "/images/HOME-AERIAL.jpg", "desc": "The Harsimus Branch Embankment is the sturdy vestige of a rail economy and landscape that once dominated Jersey City.", "aliases": ["home-section-historic"] },
+    { "id": "forest", "title": "The Natural Urban Meadow and Forest", "img": "/images/HOME-STEP2.jpg", "desc": "When rail activities on the Harsimus Branch slowed, nature moved in to colonize the deep soils of the Embankment. Inaccessible from street level, the stone islands were a protected environment.", "aliases": ["home-section-forest"] },
+    { "id": "east-coast-greenway", "title": "The East Coast Greenway", "img": "/images/HOME-EASTCOAST.jpg", "desc": "The East Coast Greenway connects 15 states and 450 cities and towns via 3,000 miles of people-powered trails from Maine to Florida.", "aliases": ["home-section-eastcoast"] },
+    { "id": "goals", "title": "Our Goals", "img": "/images/HOME-MISSION2.jpg", "desc": "Preserve the historic Harsimus Branch and its Embankment, restore its stone walls, and activate it for the public as part of a network of walking and biking trails.", "aliases": ["home-section-mission"] },
+    { "id": "next-steps", "title": "Next Steps", "img": "/images/HOME-STEP1.jpg", "desc": "The public land use process for the Branch and Embankment, and the community engagement that will carry the Coalition's ecological vision forward.", "aliases": ["home-section-steps"] }
+  ]
+}

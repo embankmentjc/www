@@ -1,0 +1,10 @@
+{
+  "path": "/2025-events",
+  "label": "2025 Events",
+  "img": "/images/NEWS-BANNER.jpg",
+  "pool": ["/images/HOME-SLIDER1.jpg", "/images/HOME-SLIDER2.jpg", "/images/HOME-STEP2.jpg", "/images/HOME-BOTTOM.jpg", "/images/HOME-HISTORIC-WALL.jpg", "/images/ABOUT-NATURE.jpg", "/images/NEWS-PETITION.jpg", "/images/NEWS-SUBSCRIBE.jpg"],
+  "sections": [
+    { "id": "annual-meeting", "title": "Embankment Coalition Annual Meeting", "img": "/images/embankment-annual-mtng-img.jpeg", "desc": "Members and supporters gathered for an update on the settlement negotiations, the unveiling of new park designs, and preparation for the November City Council vote." },
+    { "id": "council-meeting", "title": "City Council Approves the Embankment Settlement", "desc": "After two decades of litigation, the City Council unanimously approved the Embankment settlement. Supporters packed the Council chambers, lining up to speak before the vote." }
+  ]
+}

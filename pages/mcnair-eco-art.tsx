@@ -3,6 +3,7 @@ import Lightbox from "yet-another-react-lightbox"
 import "yet-another-react-lightbox/styles.css"
 import Page from "../components/page"
 import { ParallaxHeader } from "../components/theme"
+import { H2 } from "@rdub/base/heading"
 import css from "./mcnair-eco-art.module.scss"
 
 const dir = "/images/eco-art"
@@ -230,31 +231,31 @@ export default function McNairEcoArt() {
                     An exhibition at New Jersey City University exhibited 60 of the students&rsquo; work. A reception was held on June 6, 2026. Fourteen young artists were awarded special recognition.
                 </p>
 
-                <h2>Awards</h2>
+                <H2 id={"awards"}>Awards</H2>
                 <AwardGroups groups={awards} />
 
-                <h2>Honorable Mentions</h2>
+                <H2 id={"honorable-mentions"}>Honorable Mentions</H2>
                 <AwardGroups groups={honorableMentions} />
             </div>
 
             <div className={css.wide}>
-                <h2>Art from the Exhibition</h2>
+                <H2 id={"art"}>Art from the Exhibition</H2>
                 <Gallery slides={artSlides} className={css.artGallery} />
 
-                <h2>Images from the Reception</h2>
+                <H2 id={"reception"}>Images from the Reception</H2>
                 <Gallery slides={receptionSlides} />
             </div>
 
             <div className={css.body}>
-                <h2>Participating Students</h2>
+                <H2 id={"students"}>Participating Students</H2>
                 <ul className={css.students}>
                     {students.map(name => <li key={name}>{name}</li>)}
                 </ul>
 
-                <h2>Teachers and Facilitators</h2>
+                <H2 id={"teachers"}>Teachers and Facilitators</H2>
                 <p className={css.credits}>{teachers}</p>
 
-                <h2>Organizers</h2>
+                <H2 id={"organizers"}>Organizers</H2>
                 <p className={css.credits}>
                     <strong>McNair Academic High School Environmental Club</strong><br />
                     Liam Wong, Surabhi Sharma, James Dunckley, Shelley Ma, Shasha Justin, Maria Nolau (Faculty Advisor)

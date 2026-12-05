@@ -1,0 +1,15 @@
+{
+  "path": "/involved",
+  "label": "Get Involved",
+  "img": "/images/INVOLVED-BANNER2.jpg",
+  "pool": ["/images/HOME-SLIDER1.jpg", "/images/HOME-SLIDER2.jpg", "/images/HOME-STEP2.jpg", "/images/HOME-BOTTOM.jpg", "/images/HOME-HISTORIC-WALL.jpg", "/images/ABOUT-NATURE.jpg", "/images/NEWS-PETITION.jpg", "/images/NEWS-SUBSCRIBE.jpg"],
+  "sections": [
+    { "id": "member", "title": "Become a Member!", "desc": "Members are the bedrock of the Coalition. Please join us today.", "aliases": ["involved-section-member"] },
+    { "id": "volunteer", "title": "Volunteer", "img": "/images/INVOLVED_VOLUNTEER.jpg", "desc": "The Embankment Preservation Coalition operates with an all-volunteer board and volunteers from the community.", "aliases": ["involved-section-volunteer"] },
+    { "id": "signup", "title": "Sign Up for Updates", "desc": "Get news and event updates from the Embankment Preservation Coalition." },
+    { "id": "donate", "title": "Donate Today", "desc": "Your generous contribution is vital to Embankment Coalition operations. Please donate!", "aliases": ["involved-section-donate"] },
+    { "id": "partners", "title": "Our Partners", "desc": "The sponsors and supporters who make the Coalition's work possible.", "aliases": ["involved-section-partners"] },
+    { "id": "sponsors", "title": "Thank You to Our Sponsors", "desc": "Sponsors are local businesses and organizations that provide financial support to the Embankment Coalition. Please support those that make our work possible!", "aliases": ["involved-section-sponsors"] },
+    { "id": "supporters", "title": "Supporters", "desc": "Organizations that endorse the Coalition's goals. To add yours, email embankmentJC@gmail.com.", "aliases": ["involved-section-endorsements"] }
+  ]
+}

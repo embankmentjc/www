@@ -57,8 +57,9 @@ Both forms (`components/signup-form.tsx`) POST to `/api/signup` (`functions/_lib
 - Each page exports `ogMetadata` with `title`, `description`, `image`
 - Images use relative paths (`/images/og/home.jpg`)
 - `Page` component constructs absolute URLs using `VITE_SITE_URL`
-- Test page at `/og-test` shows mock social media previews
-- `/vision` sections: a `use-prms/sections` scroll spy names the in-view section in `?s=<id>` (`#<id>` and retired/long ids in `pages/vision-sections.json` `aliases` are adopted into it). On Cloudflare, the Worker (`functions/worker.ts`) rewrites the page's title / description / `og:image` per section; cards come from `pnpm og:vision` (`scripts/vision-og.py` → `public/images/og/vision/<id>.jpg`, re-renders only stale cards).
+- Test page at `/og-test` shows mock social media previews: each page's, then every section card, grouped by page
+- **Section links** (every page with anchors: home, about, vision, news, involved, 20xx-events, mcnair-eco-art, newsletter): `Page` runs a `use-prms/sections` scroll spy that names the in-view section in `?s=<id>` (`#<id>` and retired/long ids in the registry's `aliases` are adopted into it). Registries are `pages/sections/<key>.json` (`path`, card `label`, fallback `img` / `pool`, `sections`). On Cloudflare the Worker (`functions/_lib/sectionOg.ts`) rewrites the page's title / description / `og:image` per section; `run_worker_first` in `wrangler.jsonc` must list each page. Cards: `pnpm og:sections` (`scripts/section-og.py` → `public/images/og/<key>/<id>.jpg`, re-renders only stale cards)
+  - **Adding or renaming an anchor** (a heading `id`, `<section id>`, news item `id`): run `pnpm sections:sync <key>` (re-renders the page and rewrites its registry in page order, keeping curated entries and drafting new ones), curate the draft's `title` / `desc` / `img`, keep old ids as `aliases`, then `pnpm og:sections`. `pages/sections/sections.test.tsx` fails until every anchor on every page is registered, in order, with a card
 
 ### Image Optimization Guidelines
 - **Hero banners**: 1920px width max, 80-85% quality, 300-800KB target
@@ -112,7 +113,8 @@ Both forms (`components/signup-form.tsx`) POST to `/api/signup` (`functions/_lib
 ### Scripts
 - `scripts/cc-authorize.js` - OAuth authorization flow for Constant Contact (writes `tmp/.cc-tokens.json`, or `$CC_TOKEN_FILE`)
 - `scripts/cc/` - Python scripts for CC backfill operations (see `scripts/cc/README.md`)
-- `scripts/vision-og.py` - `/vision` per-section OG cards
+- `scripts/section-og.py` - per-section OG cards for every page (`pnpm og:sections`)
+- `scripts/sections-sync.sh` - `pnpm sections:sync <key>`: rewrite a page's section registry from its rendered anchors
 
 ### EPC CLI Tool
 Python CLI at `scripts/epc/` with symlink `./epc` at repo root. Uses `uv` for dependency management.

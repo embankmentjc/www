@@ -28,12 +28,12 @@ export default function Body() {
                     title={"ABOUT"}
                     subtitle={"New Jersey’s historian John T. Cunningham called Hudson County a “mantle of wheels” for its central role in transportation history. Now outdated infrastructure can meet 21st-century needs."}
                     img={"/images/ABOUT-JERSEYCITY.jpg"}
-                    btn1={{ text: "The History", href: "#about-section-history", }}
+                    btn1={{ text: "The History", href: "#history", }}
                     btn2={{ text: "Become a Member!", href: `/involved#${becomeMemberId}`, }}
                 />
             }
         >
-            <BigPicture id={"about-section-history"} title={"The History"}>
+            <BigPicture id={"history"} title={"The History"}>
                 <p>Stagecoaches, ferries, canals, and trains made Hudson County key to an early transportation network focused on the port of New York.</p>
                 <p>The first steam ferry service in the world began in 1812 when Robert Fulton traveled between Jersey City and Manhattan. </p>
                 <p>In the 1830s, the Morris Canal brought Pennsylvania coal into Jersey City. One of the earliest railroads in the country, the New Jersey Railroad, was also established. </p>
@@ -45,29 +45,29 @@ export default function Body() {
                 <p>Focused first on routes connecting the Philadelphia port to Pittsburgh and points west, the PRR turned its focus eastward during the Civil War. Acquiring leases for the United Canal and Railroad Companies route to Jersey City in 1871, the PRR gained direct access to the major port of New York. By 1910 it had built tunnels under the Hudson and East Rivers into New York, connected its main line with the Long Island Rail Road, and opened a grand passenger station in midtown Manhattan.</p>
             </ParallaxSection1>
 
-            <ConceptSection title={"The PRR in Jersey City "} src={"/images/ABOUT-JCPENRAIL.jpg"}>
+            <ConceptSection id={"prr-jersey-city"} title={"The PRR in Jersey City"} src={"/images/ABOUT-JCPENRAIL.jpg"}>
                 <p>The Pennsylvania Railroad was a large presence in Jersey City for more than a hundred years. It dominated the waterfront, changed the landscape, and especially shaped the Downtown neighborhoods.</p>
                 <p>Because the Hudson River was a great barrier to rail, early stations serving New York were built in Jersey City. The second Pennsylvania Station built at Exchange Place, Jersey City, in 1891 was the world’s largest terminal, and enabled passengers arriving by rail to move directly onto ferries without going outside.</p>
                 <p>The Harsimus Branch freight way (c. 1877) diverged from the PRR main line at Waldo Avenue to better handle burgeoning freight into Harsimus Yards. Embankment construction 1901-5 expanded its capacity. </p>
                 <p>After 1910, when Pennsylvania Station opened in New York, Jersey City passenger service dwindled. Freight also declined. In 1946, the PRR reported a loss in revenue for the first time. By 1963 the Exchange Place terminal was demolished.  The grand Beaux-Arts New York station suffered a similar fate, but its loss sparked preservation activism that has extended to other historically significant PRR sites, including the Harsimus Branch.</p>
             </ConceptSection>
 
-            <ConceptSection title={"Nation's Largest Terminal"} src={"/images/ABOUT-TERMINAL2.jpg"}>
+            <ConceptSection id={"terminal"} title={"Nation's Largest Terminal"} src={"/images/ABOUT-TERMINAL2.jpg"}>
                 <p>The Pennsylvania Station was an intermodal passenger terminal, part of the Pennsylvania Railroad’s holdings on the Hudson River in Jersey City. The terminal was located on the 1812 site of the first landing of the first steam ferry service in the world, and at which rail service began in 1834. The station was the terminus of the PRR main line running down Railroad Avenue, now Christopher Columbus Drive, to what is now Exchange Place.</p>
                 <p>In 1873 the railroad terminal was damaged by fire and the PRR hired Architect Charles Conrad Schneider to design a grand and elaborate replacement. Modeled after a terminal in Frankfort am Main, Germany, the seven-story Pennsylvania Station was built in 1891 and completed in 1892.  It was the largest terminal in the United States at the time. The arched roof of the building had a single span of 250 feet.</p>
             </ConceptSection>
 
-            <ConceptSection title={"New York City Tunnel"} src={"/images/ABOUT-TUNNEL.jpg"}>
+            <ConceptSection id={"tunnel"} title={"New York City Tunnel"} src={"/images/ABOUT-TUNNEL.jpg"}>
                 <p>The Pennsylvania Railroad (PRR) consolidated its control of railroads in New Jersey with the lease of United New Jersey Railroad and Canal Company in 1871. At that time PRR considered a proposal for a bridge to Manhattan but rejected it. An alternative was to tunnel under the Hudson River, but tunnels were not feasible for steam locomotives. The development of the electric locomotive at the turn of the century made a tunnel practical. In 1901, PRR President Alexander Cassatt announced a plan to enter New York City by tunneling under the Hudson and building a grand station on the West Side of Manhattan south of 34th Street.</p>
                 <p>The 1910 opening of the PRR tunnels led to a substantial reduction in PRR traffic to Jersey City. In 1911, the Hudson and Manhattan Railroad, a rapid transit system, began operating over the PRR line west of Waldo Yard, connecting with the new Manhattan Transfer station at Harrison. Ferry service at the Jersey City terminal ended in 1949 and the last PRR passenger train used used the main line to Exchange Place in November 1961.</p>
             </ConceptSection>
 
-            <ConceptSection title={"Public Transit Connections"} src={"/images/ABOUT-NEWARK.jpg"}>
+            <ConceptSection id={"transit"} title={"Public Transit Connections"} src={"/images/ABOUT-NEWARK.jpg"}>
                 <p>After the turn of the 20th century, electric trolley cars owned by the Public Service Company ran from the Pennsylvania Station at Exchange Place in Jersey City, taking passengers south to Bayonne and to other parts of Hudson County. The Public Service depot was next to the Pennsylvania Railroad ferry slip, had a large covered shed, and sheltered several trolley lines for the city. This public transportation infrastructure was critical to support the sharp growth in Jersey City's population, largely fueled by immigration, at the time.</p>
                 <p>A century later, Jersey City is experiencing similar population growth. Public transportation plays a critical role in supporting this growth. Jersey City has already re-introduced electric light rail to its urban infrastructure. It is critical that Jersey City keeps in place historic railroad rights-of-way in order to enhance current and accommodate future public transportation options.</p>
             </ConceptSection>
 
-            <ParallaxSection1 title={"Harsimus Branch and Embankment"} img={"/images/ABOUT-AERIAL.jpg"}>
+            <ParallaxSection1 id={"harsimus-branch"} title={"Harsimus Branch and Embankment"} img={"/images/ABOUT-AERIAL.jpg"}>
                 <p className="offset-md-top-66">The Harsimus Branch separated from the Pennsylvania Railroad main line near Waldo Avenue in Jersey City. A two-track line traversed the edge of the Harsimus Cemetery and, to address a grade change from the Palisades to marshy areas below, ran over trestles past an ash dump transformed into a park (Mary Benson Park), then crossed Newark Avenue and continued to Brunswick Street and east along Sixth Street to the Harsimus Yards.</p>
                 <p>The freight line also connected to a spur of the New Jersey Junction Railroad just before reaching Brunswick Street, allowing waterfront freight to be moved north at the base of the Palisades to other rail systems.</p>
                 <p>When in 1905 the massive stone Embankment was completed, it expanded the number of tracks from Brunswick east to seven. These funneled into five tracks as the line crossed Henderson Street (current Marin Boulevard) and headed southeast into the Harsimus Yards. </p>
@@ -84,7 +84,7 @@ export default function Body() {
                 <p>The population of Jersey City increased from 82,546 in 1870 to 206,433 in 1900 (Condit, 1981, p. 373), with much of this increase attributable to European immigration. Some 800-plus workers were employed at the Harsimus Yards at its peak; this number may have been possible because of European immigration. At a time when most people walked to work, it must be assumed that an increasing portion of the local population worked at the nearby Yards, or at the rail-related warehouses and express companies in the adjacent Warehouse district.</p>
             </ConceptSection>
 
-            <ConceptSection title={"6th Street Embankment"} src={"/images/ABOUT-6TH.jpg"}>
+            <ConceptSection id={"6th-street"} title={"6th Street Embankment"} src={"/images/ABOUT-6TH.jpg"}>
                 <p>The Embankment is the massive stone section of the Harsimus Branch running parallel to 6th Street in Jersey City.  The Embankment comprises six segments extending from Brunswick Street on the west to Marin Boulevard on the east, where its seven tracks became five and turned south to run into the Harsimus Yards.</p>
                 <p>The Embankment replaced an earlier elevated iron freight way that was planned in the late 1860s and constructed in the mid-1870s. Contemporary accounts indicate that the iron freightway was used in the Embankment's construction, and that rail service to the Harsimus Yards continued throughout the period of construction. Quite possibly part or most of the freight way was left within the earthen fill.</p>
                 <p>Today the Embankment bridges spanning the avenues are gone, but the segments are largely intact.</p>
@@ -115,7 +115,7 @@ export default function Body() {
 
             <ParallaxSection2
                 title={"Recognitions"}
-                id={"about-section-recognitions"}
+                id={"recognitions"}
                 img={"/images/ABOUT-AERIAL.jpg"}
                 blurb={
                     <h6 className="text-bold">Government agencies and other organizations have formally recognized the merits of the Harsimus Branch and Embankment.</h6>
@@ -146,18 +146,18 @@ export default function Body() {
                 }
             />
 
-            <GradientHeader id={"about-section-coalition"} title={"Embankment Preservation Coalition"} />
+            <GradientHeader id={"coalition"} title={"Embankment Preservation Coalition"} />
 
-            <Paragraphs id={"about-section-background"} title={"Our Background"}>
+            <Paragraphs id={"background"} title={"Our Background"}>
                 <p>The Embankment Preservation Coalition formed in 1998 as a working group that evolved from meetings of more than a hundred neighbors concerned about a proposal to demolish the Harsimus Branch Embankment and develop the site, which is located in Downtown Jersey City and forms the boundary of two National Historic Districts.</p>
                 <p>The group spent months researching the historic, environmental, aesthetic, and cultural aspects of this structure. Findings led to a consensus that the Embankment is an important and irreplaceable historic, environmental, and transportation resource that must be preserved.  A nonprofit organized in 1999 to preserve the Embankment structure and reuse the Branch for multiple public purposes.</p>
             </Paragraphs>
 
-            <ParallaxSection1 title={"Coalition Achievements"} id={"about-section-donate"} img={"/images/VISION-HISTORY.jpg"} >
+            <ParallaxSection1 title={"Coalition Achievements"} id={"achievements"} img={"/images/VISION-HISTORY.jpg"} >
                 <p>The Embankment Preservation Coalition is a grassroots, all-volunteer organization. Learn how the Coalition has since garnered wide support, and how you can join in preservation efforts.</p>
             </ParallaxSection1>
 
-            <Paragraphs id={"vision-section-background"}>
+            <Paragraphs>
                 <p>Withdrawal of a City redevelopment plan to demolish the historic structure</p>
                 <p>Documentation of the history and present contribution of the structure to the integrity of two National Historic Districts</p>
                 <p>Nomination of the site for historic status at the state, federal, and city levels. This nomination was reviewed and approved by the State Review Board for Historic Places, the Jersey City Historic Preservation Commission, the Jersey City Planning Board, the Jersey City Municipal Council, and Mayor Glenn L. Cunningham. The Embankment was listed in the State Register of Historic Places in 1999, determined eligible for listing on the National Register in 2000, and was declared a Municipal Landmark in January 2003. Following a court challenge, it was once again landmarked in 2006. </p>

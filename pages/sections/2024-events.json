@@ -1,0 +1,13 @@
+{
+  "path": "/2024-events",
+  "label": "2024 Events",
+  "img": "/images/NEWS-BANNER.jpg",
+  "pool": ["/images/HOME-SLIDER1.jpg", "/images/HOME-SLIDER2.jpg", "/images/HOME-STEP2.jpg", "/images/HOME-BOTTOM.jpg", "/images/HOME-HISTORIC-WALL.jpg", "/images/ABOUT-NATURE.jpg", "/images/NEWS-PETITION.jpg", "/images/NEWS-SUBSCRIBE.jpg"],
+  "sections": [
+    { "id": "bot-art-walk", "title": "Children’s Botanical Art Walk", "desc": "Jessica Costantine, educator and Embankment Coalition board member, will lead a walk along the Embankment to identify and draw plants that thrive in this urban landscape." },
+    { "id": "a-look-back", "title": "A Look Back at Our Downtown Neighborhood and Railroad Operations on the Embankment", "desc": "Bennett Levin, our May 5 presenter (see above), will return on May 19th to share his memories of Downtown Jersey City neighborhoods during World War II, with a focus on the Pennsylvania Railroad…" },
+    { "id": "nj-preservation-conference", "title": "NJ State History/Historic Preservation Conference", "desc": "Workshops, Workshop, tours, and Conference Welcoming Event, at Central Railroad of New Jersey (CRRNJ)Terminal, Liberty State Park." },
+    { "id": "rails-to-trails", "title": "Rails to Trails: Preserving the Past and Creating a Sustainable Future", "desc": "A presentation on Day 2 of the NJ State History/Historic Preservation Conference, NJCU." },
+    { "id": "annual-mtng", "title": "Embankment Preservation Coalition Annual Members Meeting", "desc": "Presentation, status report, refreshments." }
+  ]
+}

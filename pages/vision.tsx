@@ -10,9 +10,6 @@ import {
 import React from "react";
 import { becomeMemberId, donateId, sponsorsId, visionId, volunteerId } from "../components/ids";
 import { H1, H2 } from "@rdub/base/heading";
-import { useLocation, useNavigationType } from "react-router-dom";
-import { useSectionSpy } from "use-prms/sections";
-import { VISION_ALIASES, VISION_SECTION_IDS, VISION_SECTION_KEY } from "./vision-sections";
 
 export const ogMetadata = {
   title: "Our Vision - The Embankment",
@@ -21,16 +18,6 @@ export const ogMetadata = {
 }
 
 export default function Body() {
-  const location = useLocation()
-  const navType = useNavigationType()
-  // The section in view lives in `?s=`, where a link unfurler sees it (`functions/vision.ts`). An incoming `#id`, or a
-  // retired / long id, is adopted into it. Section ids sit on heading anchors already offset for the sticky nav.
-  useSectionSpy({
-    sections: VISION_SECTION_IDS,
-    mode: { kind: "param", key: VISION_SECTION_KEY },
-    aliases: VISION_ALIASES,
-    nav: { location, navType },
-  })
   return (
     <Page
       path="vision"
@@ -233,7 +220,7 @@ export default function Body() {
       </ParallaxSection2>
 
       <ArtistSection
-        title={"Kerry Kolenut: A Journey Through History"}
+        id={"kerry-kolenut"} title={"Kerry Kolenut: A Journey Through History"}
         src="/images/kerrykolenut_embankment_12.jpg"
         alt="Photograph of plant labeled with chalk growing on Embankment stones, by Kerry Kolenut"
         caption="Photograph by Kerry Kolenut"
@@ -261,7 +248,7 @@ export default function Body() {
       </ArtistSection>
 
       <ArtistSection
-        title={"Eileen Ferara: A Green Network"}
+        id={"eileen-ferara"} title={"Eileen Ferara: A Green Network"}
         src="/images/Eileen_Ferara_EC2.jpg"
         caption="Artwork by Eileen Ferara (photo by Ed Fausty)"
         figCols={6}

@@ -1,0 +1,8 @@
+{
+  "path": "/newsletter",
+  "label": "Newsletter",
+  "img": "/images/NEWS-SUBSCRIBE.jpg",
+  "sections": [
+    { "id": "newsletter-archive", "title": "Newsletter Archive", "desc": "Browse past issues of the Embankment Preservation Coalition newsletter." }
+  ]
+}

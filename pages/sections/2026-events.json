@@ -1,0 +1,15 @@
+{
+  "path": "/2026-events",
+  "label": "2026 Events",
+  "img": "/images/NEWS-BANNER.jpg",
+  "pool": ["/images/HOME-SLIDER1.jpg", "/images/HOME-SLIDER2.jpg", "/images/HOME-STEP2.jpg", "/images/HOME-BOTTOM.jpg", "/images/HOME-HISTORIC-WALL.jpg", "/images/ABOUT-NATURE.jpg", "/images/NEWS-PETITION.jpg", "/images/NEWS-SUBSCRIBE.jpg"],
+  "sections": [
+    { "id": "design-meetings", "title": "Community Design Meetings for Blocks 1 and 2", "img": "/images/2026-renders/Phase_1_Site_Plan.jpg", "desc": "Jersey City's Infrastructure and Sustainability staff presented designs for the Block 1 right-of-way and the Block 2 park and trail, and gathered the public's feedback, at meetings with the Jersey…" },
+    { "id": "imur-exhibition", "title": "From Vision to Reality: The Embankment Now", "img": "/images/2026-renders/Block_2_Field_Station.jpg", "desc": "IMUR Gallery and the Embankment Coalition presented an exhibition of designs for the two easternmost blocks of the Harsimus Branch Embankment, accompanied by original art inspired by the site." },
+    { "id": "earth-day", "title": "Earth Day 2026", "desc": "The Embankment Coalition joined the Jersey City Parks Coalition tents at the Hudson County Improvement Authority's Earth Day event, \"Our Future, Our Home.\"" },
+    { "id": "senses-walks", "title": "Banking on Our Senses: Embankment Walks", "img": "/images/HOME-STEP2.jpg", "desc": "Cities are an assault of sights and sounds. On two walks along the Embankment, evolutionary biologist Dr. Jarome R." },
+    { "id": "eco-art", "title": "McNair x Embankment Jersey City Eco-Youth Art Exhibition", "img": "/images/eco-art/reception/01.jpg", "desc": "The McNair Academic High School Environmental Club and the Embankment Preservation Coalition ran an eco-art competition for Jersey City youth (1st–12th grade)." },
+    { "id": "pages-in-the-park", "title": "Pages in the Park", "desc": "The Embankment Coalition tabled at this sold-out outdoor reading party, hosted by the Jersey City Free Public Library and Reading Rhythms." },
+    { "id": "annual-meeting", "title": "Embankment Coalition Annual Meeting", "img": "/images/2026-renders/Blocks_3-6_Forest_Trail_Fall.jpg", "desc": "The Coalition celebrated 28 years of grassroots perseverance, presented designs for the first two blocks of park and trail (Phase 1), and outlined next steps as it transitions to a conservancy." }
+  ]
+}

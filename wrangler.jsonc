@@ -9,7 +9,28 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*", "/vision", "/vision/"]
+    "run_worker_first": [
+      "/api/*",
+      "/",
+      "/about",
+      "/about/",
+      "/vision",
+      "/vision/",
+      "/news",
+      "/news/",
+      "/involved",
+      "/involved/",
+      "/2026-events",
+      "/2026-events/",
+      "/2025-events",
+      "/2025-events/",
+      "/2024-events",
+      "/2024-events/",
+      "/mcnair-eco-art",
+      "/mcnair-eco-art/",
+      "/newsletter",
+      "/newsletter/"
+    ]
   },
   "routes": [
     { "pattern": "embankment.org", "custom_domain": true },

@@ -1,9 +1,26 @@
 import { ReactNode } from "react";
 
 import { Helmet } from 'react-helmet-async'
+import { useLocation, useNavigationType } from "react-router-dom";
+import { useSectionSpy } from "use-prms/sections";
+import { pageSections, SECTION_KEY, type PageSections } from "../pages/sections";
 import Footer from "./footer";
 import Nav from "./nav";
 import {Modal} from "./modal";
+
+/** Names the section in view in `?s=<id>`, where a link unfurler sees it (`functions/_lib/sectionOg.ts`); an incoming
+ * `#id`, or a retired / long id, is adopted into it. Section ids sit on heading anchors already offset for the sticky nav. */
+function SectionSpy({ page }: { page: PageSections }): null {
+    const location = useLocation()
+    const navType = useNavigationType()
+    useSectionSpy({
+        sections: page.ids,
+        mode: { kind: "param", key: SECTION_KEY },
+        aliases: page.aliases,
+        nav: { location, navType },
+    })
+    return null
+}
 
 export default function Page({ path, children, banner, headerChildren, navStuck, modal, title, description, ogImage, }: {
     path: string
@@ -24,6 +41,7 @@ export default function Page({ path, children, banner, headerChildren, navStuck,
         ? (ogImage.startsWith('http') ? ogImage : `${siteUrl}${ogImage}`)
         : defaultImage
     const pageUrl = `${siteUrl}${path === 'index' ? '' : `/${path}`}`
+    const sections = pageSections(useLocation().pathname)
 
     return (<>
         <Helmet>
@@ -52,6 +70,7 @@ export default function Page({ path, children, banner, headerChildren, navStuck,
         {/*        <div className="offset-top-41 text-center"><div className="spinner" /></div>*/}
         {/*    </div>*/}
         {/*</div>*/}
+        {sections && <SectionSpy key={sections.key} page={sections} />}
         <div className="page text-center">
             {modal && <Modal />}
             {banner}

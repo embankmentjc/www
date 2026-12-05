@@ -6,7 +6,7 @@ import { ogMetadata as aboutMetadata } from "./about";
 import { ogMetadata as newsMetadata } from "./news";
 import { ogMetadata as involvedMetadata } from "./involved";
 import { ogMetadata as nowMetadata } from "./now";
-import { VISION_SECTION_KEY, visionOgImage, visionSections } from "./vision-sections";
+import { sectionHref, sectionOgImage, sectionPages } from "./sections";
 
 const pages = [
     { path: "/", name: "Home", ...homeMetadata },
@@ -50,7 +50,7 @@ function OGPreview({ path, name, title, description, image }: {
             </div>
             <a href={path} style={{ display: 'block', textDecoration: 'none' }}>
                 <img
-                    src={fullImageUrl}
+                    src={image}
                     alt={title}
                     style={{
                         width: '100%',
@@ -112,22 +112,26 @@ export default function OGTestPage() {
                         <OGPreview key={page.path} {...page} />
                     ))}
 
-                    <h2 id="vision-sections" style={{ margin: '40px 0 10px' }}>/vision sections</h2>
-                    <p style={{ marginBottom: '30px', fontSize: '14px', color: '#999' }}>
-                        Each section of the Vision page has its own link (<code>/vision?s=…</code>), and the page keeps that link current as you scroll. Shared, each link previews with its section's card.
-                    </p>
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 420px), 1fr))', columnGap: '30px' }}>
-                        {visionSections.map(({ id, title, desc }) => (
-                            <OGPreview
-                                key={id}
-                                path={`/vision?${VISION_SECTION_KEY}=${id}`}
-                                name={title}
-                                title={`${title} - The Embankment`}
-                                description={desc}
-                                image={visionOgImage(id)}
-                            />
-                        ))}
-                    </div>
+                    {sectionPages.map(page => (
+                        <div key={page.key}>
+                            <h2 id={`${page.key}-sections`} style={{ margin: '40px 0 10px' }}>{page.path === '/' ? 'Home' : page.path} sections</h2>
+                            <p style={{ marginBottom: '30px', fontSize: '14px', color: '#999' }}>
+                                Each section has its own link (<code>{page.path}?s=…</code>), which the page keeps current as you scroll. Shared, each link previews with its section's card.
+                            </p>
+                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 420px), 1fr))', columnGap: '30px' }}>
+                                {page.sections.map(({ id, title, desc }) => (
+                                    <OGPreview
+                                        key={id}
+                                        path={sectionHref(page, id)}
+                                        name={title}
+                                        title={`${title} - The Embankment`}
+                                        description={desc}
+                                        image={sectionOgImage(page, id)}
+                                    />
+                                ))}
+                            </div>
+                        </div>
+                    ))}
                 </div>
             </section>
         </Page>

@@ -74,7 +74,7 @@ function BannerSlides() {
 
 function IntroSectionWhat() {
     return (
-        <Section id="home-section-what" title={"What is the Harsimus Branch and Embankment?"} h1={true}>
+        <Section id="what" title={"What is the Harsimus Branch and Embankment?"} h1={true}>
             <div className="row justify-content-sm-center">
                 <div className="col-md-9 col-xl-8">
                     <p>The Harsimus Branch is a rail corridor running for about a mile in Jersey City. Its Embankment is a massive, segmented stone structure with lush green meadows and forest on top that developed naturally when freight service ended. </p>
@@ -108,15 +108,15 @@ function IntroSectionWhat() {
 
 function ConceptSections() {
     return (<>
-        <ConceptSection id="home-section-historic" title={"The Historic Embankment"} src={"/images/HOME-AERIAL.jpg"} figure={false}>
+        <ConceptSection id="historic" title={"The Historic Embankment"} src={"/images/HOME-AERIAL.jpg"} figure={false}>
             <p>The Harsimus Branch Embankment is the sturdy vestige of a rail economy and landscape that once dominated Jersey City. The masonry and earth structure possesses a remarkable physical integrity and during construction the journalistic accounts stressed its monumental qualities. Landscape historian John Stilgoe writes of the structure as having “the everlasting solidity of Egyptian pyramids and Inca roads” (Stilgoe, 1998, p. 42).</p>
             <p>Designed by James J. Ferris, a prominent civil engineer and politician in Jersey City, the Embankment was erected from 1901-1905 to replace an existing iron and timber elevated rail line that was deemed too low and unstable. The Embankment stone structure ranged from 27 feet  to 13 feet  in height with each stone weighing nearly a ton. At this scale, the stone and earth structure not only resolved the instability of the existing structure but also better absorbed the vibrations and noises from the constant industrial traffic moving through the Jersey City community - creating a safer and healthier urban environment. </p>
         </ConceptSection>
-        <ConceptSection id="home-section-forest" title={"The Natural Urban Meadow and Forest"} src={"/images/HOME-STEP2.jpg"} figure={false}>
+        <ConceptSection id="forest" title={"The Natural Urban Meadow and Forest"} src={"/images/HOME-STEP2.jpg"} figure={false}>
             <p>When rail activities on the Harsimus Branch slowed, nature moved in to colonize the deep soils of the Embankment. Inaccessible from street level, the stone islands were a protected environment. Meadows and a natural forest established themselves within a densely built out urban context. Birds and butterflies found niches in the center of hardscape—an expanded habitat.</p>
             <p>A community of plants has established itself without human intervention. Though stewardship of the historic site may require some removal of trees with roots disturbing the stones, the current ecology is self-sufficient and needs no maintenance to survive. Preserving the green corridor will set precedent for cities around the world, demonstrating that a healthy ecology and urban infrastructure are compatible, not competitors.</p>
         </ConceptSection>
-        <ConceptSection id="home-section-eastcoast" title={"The East Coast Greenway"} src={"/images/HOME-EASTCOAST.jpg"} figure={false}>
+        <ConceptSection id="east-coast-greenway" title={"The East Coast Greenway"} src={"/images/HOME-EASTCOAST.jpg"} figure={false}>
             <p>The East Coast Greenway connects 15 states and 450 cities and towns via 3,000 miles of people-powered trails from Maine to Florida. A collaborative effort led by the East Coast Greenway Alliance partnering with nonprofits, businesses, and governments, the Greenway represents a commitment to public health, environmental sustainability, economic development, and civic engagement by communities along its length. The goal: a largely off-road trail offering a safe place for people of all ages and abilities to exercise, commute, and visit new destinations.</p>
             <p>About 60% of the permanent Greenway route is in place in New Jersey but only a small portion is complete in Hudson County.  We aim to change that! An interim on-road route exists but, for safety reasons, is not recommended. The permanent, largely off-road route will enter Jersey City from New York via ferry or the Hudson River Waterfront Walkway from the George Washington Bridge. It will continue along Sixth Street over the Embankment and through the Bergen Arches, and use other corridors to Jersey City’s West Side and on to Secaucus.</p>
         </ConceptSection>
@@ -203,9 +203,9 @@ export default function Body() {
                 <p className={css.subtitle}>Click <a href={"/now"}>HERE</a> to help us make <a href={`/vision#${visionId}`}>the Embankment vision</a> a reality.</p>
             </GradientHeader>
             <ConceptSections/>
-            <ParallaxSection1 id={"home-section-now"} img={"/images/HOME-BOTTOM.jpg"}/>
+            <ParallaxSection1 img={"/images/HOME-BOTTOM.jpg"}/>
             <IconBoxesSection
-                id={"home-section-mission"}
+                id={"goals"}
                 title={"Our Goals"}
                 src={"/images/HOME-MISSION2.jpg"}
                 boxes={[{
@@ -222,7 +222,7 @@ export default function Body() {
                     blurb: "To activate for the public, in environmentally sustainable ways, a network of local and regional pedestrian and biking trails, linked to the East Coast Greenway.",
                 }]}
             />
-            <GradientHeader id={"home-section-steps"} title={"Next Steps"}/>
+            <GradientHeader id={"next-steps"} title={"Next Steps"}/>
             <NextSteps/>
             <ParallaxSection1 title={<a href="/vision">Explore Our Vision</a>} img={"/images/HOME-SLIDER3.jpg"}/>
         </Page>

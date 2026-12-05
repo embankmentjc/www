@@ -118,13 +118,13 @@ export default function Nav({ cur, navStuck }: { cur: string, navStuck?: boolean
         return (
             <ul className="rd-navbar-nav">
                 <SubMenu key="home" path="/" text="HOME" items={[
-                    { hash: "home-section-what", text: "What is the Embankment?", },
-                    { hash: "home-section-mission", text: "What are the Coalition's Goals?", },
-                    { hash: "home-section-steps", text: "What are the Next Steps?", },
+                    { hash: "what", text: "What is the Embankment?", },
+                    { hash: "goals", text: "What are the Coalition's Goals?", },
+                    { hash: "next-steps", text: "What are the Next Steps?", },
                 ]} />
                 <SubMenu key="about" path="/about" text="ABOUT" items={[
-                    { hash: "about-section-history", text: "The History", },
-                    { hash: "about-section-coalition", text: "The Coalition", },
+                    { hash: "history", text: "The History", },
+                    { hash: "coalition", text: "The Coalition", },
                 ]} />
                 <SubMenu key="vision" path="/vision" text="OUR VISION" items={[
                     { hash: "philosophy", text: "Our Philosophy", },
@@ -140,7 +140,7 @@ export default function Nav({ cur, navStuck }: { cur: string, navStuck?: boolean
                 ]} />
                 <SubMenu key="news" path="/news" text="NEWS + EVENTS" items={[
                     { hash: newsId, text: "News + Press", },
-                    { hash: "news-section-subscribe", text: "Subscribe", },
+                    { hash: "subscribe", text: "Subscribe", },
                 ]} />
                 <SubMenu key="donate" path="/involved" hash={donateId} text="DONATE" />
                 <SubMenu key="sponsors" path="/involved" hash={sponsorsId} text="SPONSORS" />

@@ -5,7 +5,8 @@
 
 import type { CcEnv } from "./_lib/cc"
 import { handleSignup } from "./_lib/signup"
-import { sectionMeta, stampMeta } from "./_lib/visionOg"
+import { sectionMeta, stampMeta } from "./_lib/sectionOg"
+import { pageSections } from "../pages/sections"
 import { handleIntakeEmail, type IntakeEnv } from "./api/intake/email"
 
 type Env = CcEnv & IntakeEnv & { ASSETS: Fetcher }
@@ -18,16 +19,14 @@ export default {
                 return handleSignup(request, env)
             case "/api/intake/email":
                 return handleIntakeEmail(request, env)
-            case "/vision":
-            case "/vision/":
-                return vision(request, env)
         }
+        if (pageSections(url.pathname)) return sections(request, env)
         return env.ASSETS.fetch(request)
     },
 } satisfies ExportedHandler<Env>
 
-/** `/vision?s=<id>`: stamp the linked section's title / description / og:image into the static page. */
-async function vision(request: Request, env: Env): Promise<Response> {
+/** `<page>?s=<id>`: stamp the linked section's title / description / og:image into the static page. */
+async function sections(request: Request, env: Env): Promise<Response> {
     const res = await env.ASSETS.fetch(request)
     const meta = request.method === "GET" ? sectionMeta(new URL(request.url)) : null
     if (!meta || !(res.headers.get("content-type") ?? "").startsWith("text/html")) return res

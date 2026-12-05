@@ -1,0 +1,14 @@
+{
+  "path": "/mcnair-eco-art",
+  "label": "Eco-Youth Art",
+  "img": "/images/eco-art/reception/01.jpg",
+  "sections": [
+    { "id": "awards", "title": "Awards", "img": "/images/eco-art/awards/best-in-show-chougule-beneath-the-lilies.jpg", "desc": "Fourteen young artists recognized at the June 6, 2026 reception at New Jersey City University." },
+    { "id": "honorable-mentions", "title": "Honorable Mentions", "img": "/images/eco-art/awards/hm-embankment-johnson-embankment-cola.jpg", "desc": "Honorable mentions from the McNair x Embankment eco-art competition for Jersey City youth." },
+    { "id": "art", "title": "Art from the Exhibition", "img": "/images/eco-art/awards/best-in-show-syers-fabulous-friends.jpg", "desc": "60 works by Jersey City students, grades 1–12, exhibited at New Jersey City University's Visual Arts Gallery, June 1–6, 2026." },
+    { "id": "reception", "title": "Images from the Reception", "img": "/images/eco-art/reception/01.jpg", "desc": "Photos from the June 6, 2026 reception at New Jersey City University." },
+    { "id": "students", "title": "Participating Students", "img": "/images/eco-art/reception/02.jpg", "desc": "The more than 80 Jersey City students, grades 1–12, who submitted work inspired by the Embankment and the city's ecosystems." },
+    { "id": "teachers", "title": "Teachers and Facilitators", "img": "/images/eco-art/reception/03.jpg", "desc": "The teachers and facilitators who helped Jersey City students take part." },
+    { "id": "organizers", "title": "Organizers", "img": "/images/eco-art/reception/04.jpg", "desc": "The McNair Academic High School Environmental Club and the Embankment Preservation Coalition." }
+  ]
+}

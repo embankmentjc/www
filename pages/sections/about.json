@@ -1,0 +1,25 @@
+{
+  "path": "/about",
+  "label": "About",
+  "img": "/images/ABOUT-JERSEYCITY.jpg",
+  "sections": [
+    { "id": "history", "title": "The History", "img": "/images/VISION-HISTORY.jpg", "desc": "Stagecoaches, ferries, canals, and trains made Hudson County key to an early transportation network focused on the port of New York.", "aliases": ["about-section-history"] },
+    { "id": "pennsylvania-railroad", "title": "Pennsylvania Railroad", "img": "/images/ABOUT-SLIDER5.jpg", "desc": "By the time the Pennsylvania Railroad (PRR) was chartered (1846), the proliferation of railroads had shown that the future was rail. By 1882, the dynamic PRR had become the world’s largest railroad." },
+    { "id": "prr-jersey-city", "title": "The PRR in Jersey City", "img": "/images/ABOUT-JCPENRAIL.jpg", "desc": "The Pennsylvania Railroad was a large presence in Jersey City for more than a hundred years. It dominated the waterfront, changed the landscape, and especially shaped the Downtown neighborhoods.", "aliases": ["the-prr-in-jersey-city"] },
+    { "id": "terminal", "title": "Nation's Largest Terminal", "img": "/images/ABOUT-TERMINAL2.jpg", "desc": "The Pennsylvania Station was an intermodal passenger terminal, part of the Pennsylvania Railroad’s holdings on the Hudson River in Jersey City.", "aliases": ["nation-s-largest-terminal"] },
+    { "id": "tunnel", "title": "New York City Tunnel", "img": "/images/ABOUT-TUNNEL.jpg", "desc": "The Pennsylvania Railroad (PRR) consolidated its control of railroads in New Jersey with the lease of United New Jersey Railroad and Canal Company in 1871.", "aliases": ["new-york-city-tunnel"] },
+    { "id": "transit", "title": "Public Transit Connections", "img": "/images/ABOUT-NEWARK.jpg", "desc": "After the turn of the 20th century, electric trolley cars owned by the Public Service Company ran from the Pennsylvania Station at Exchange Place in Jersey City, taking passengers south to Bayonne…", "aliases": ["public-transit-connections"] },
+    { "id": "harsimus-branch", "title": "Harsimus Branch and Embankment", "img": "/images/ABOUT-AERIAL.jpg", "desc": "The Harsimus Branch separated from the Pennsylvania Railroad main line near Waldo Avenue in Jersey City.", "aliases": ["harsimus-branch-and-embankment"] },
+    { "id": "lay-of-the-land", "title": "Lay of the Land", "img": "/images/ABOUT-1830.jpg", "desc": "The Harsimus Branch and other rail lines terminated along low-lying Jersey City waterfront." },
+    { "id": "harsimus-yards", "title": "Harsimus Yards", "img": "/images/ABOUT-YARDS.jpg", "desc": "The Harsimus Yards occupied filled-in land along the Hudson River, beginning at the north where the Erie Yards ended and extending south to Exchange Place." },
+    { "id": "6th-street", "title": "6th Street Embankment", "img": "/images/ABOUT-6TH.jpg", "desc": "The Embankment is the massive stone section of the Harsimus Branch running parallel to 6th Street in Jersey City.", "aliases": ["6th-street-embankment"] },
+    { "id": "trestles", "title": "Trestles", "img": "/images/ABOUT-TRELLIS.jpg", "desc": "Iron trestles supported by stone stanchions or piers carried Harsimus Branch freight trains from Jersey City’s Brunswick Street, where the stone Embankment ended, to Newark Avenue, then across Newark…" },
+    { "id": "palisades", "title": "Palisades", "img": "/images/ABOUT-PALISADES.jpg", "desc": "Moving east to west, the Harsimus Branch in Jersey City exited the trestle portion via an abutment on the Palisades just east of the Harsimus Cemetery." },
+    { "id": "nature-moves-in", "title": "Nature Moves In", "img": "/images/ABOUT-NATURE.jpg", "desc": "As rail slowed and then ended on the Jersey City Harsimus Branch, nature began to colonize the line, especially on the Palisades and in the deep soils of the Embankment." },
+    { "id": "end-of-the-line", "title": "End of the Line", "img": "/images/ABOUT-REMOVAL.jpg", "desc": "After rail traffic on the Harsimus Branch ended, tracks from all Embankment segments and trestles to the west were removed, as well as most signaling, switching and watering systems." },
+    { "id": "recognitions", "title": "Recognitions", "img": "/images/ABOUT-HISTORIC.jpg", "desc": "", "aliases": ["about-section-recognitions"] },
+    { "id": "coalition", "title": "Embankment Preservation Coalition", "img": "/images/NEWS-LINK.jpg", "desc": "A grassroots, all-volunteer organization working since 1998 to preserve the Harsimus Branch and its Embankment.", "aliases": ["about-section-coalition"] },
+    { "id": "background", "title": "Our Background", "img": "/images/HOME-HISTORIC-WALL.jpg", "desc": "The Coalition formed in 1998 from meetings of more than a hundred neighbors concerned about a proposal to demolish the Harsimus Branch Embankment.", "aliases": ["about-section-background"] },
+    { "id": "achievements", "title": "Coalition Achievements", "img": "/images/HOME-STEP3B.jpg", "desc": "The withdrawal of a demolition plan, historic designations, broad endorsements, cleanups and tree plantings: what the all-volunteer Coalition has achieved.", "aliases": ["about-section-donate", "vision-section-background"] }
+  ]
+}

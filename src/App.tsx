@@ -1,5 +1,6 @@
 import { Routes, Route } from 'react-router-dom'
 import ScrollToHash from './components/ScrollToHash'
+import SectionLinks from './components/SectionLinks'
 
 // Pages
 import Home from '../pages/index'
@@ -23,6 +24,7 @@ export default function App() {
   return (
     <>
       <ScrollToHash />
+      <SectionLinks />
       <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/about" element={<About />} />

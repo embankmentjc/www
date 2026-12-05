@@ -6,7 +6,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs"
 import { resolve } from "node:path"
 import { describe, expect, it } from "vitest"
 import { anchors } from "./anchors"
-import { pageSections, sectionOgImage, sectionPages } from "./index"
+import { pageSections, sectionLink, sectionOgImage, sectionPages } from "./index"
 import { renderPage } from "./render"
 import { ROUTES } from "./routes"
 
@@ -43,5 +43,28 @@ describe("registries", () => {
         const first: string[] = wrangler.assets.run_worker_first
         const want = sectionPages.flatMap(p => (p.path === "/" ? ["/"] : [p.path, `${p.path}/`]))
         expect(want.filter(p => !first.includes(p))).toEqual([])
+    })
+})
+
+describe("sectionLink", () => {
+    const base = "https://embankment.org/vision/?s=light-touch"
+    it("rewrites `#id` links to known sections (or aliases) as `?s=` links, on this page or another", () => {
+        expect([
+            sectionLink("#phase-1", base),
+            sectionLink("/vision#vision", base),
+            sectionLink("/vision/#vision-section-vision", base),
+            sectionLink("/#home-section-mission", base),
+            sectionLink("https://embankment.org/about#history", base),
+        ]).toEqual(["/vision?s=phase-1", "/vision?s=vision", "/vision?s=vision", "/?s=goals", "/about?s=history"])
+    })
+
+    it("leaves other links alone", () => {
+        expect([
+            sectionLink("#nope", base),
+            sectionLink("/vision", base),
+            sectionLink("/now#anything", base),
+            sectionLink("https://example.com/vision#vision", base),
+            sectionLink("mailto:embankmentjc@gmail.com", base),
+        ]).toEqual([null, null, null, null, null])
     })
 })

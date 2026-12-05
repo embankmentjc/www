@@ -238,7 +238,7 @@ export const newsItems: NewsItem[] = [
     },
     {
         id: "nj-preservation-conference",
-        title: "NJ State History/Historic Preservation Conference<",
+        title: "NJ State History/Historic Preservation Conference",
         date: "2024-06-05",
         children: `Workshops, Workshop, tours, and Conference Welcoming Event, at Central Railroad of New Jersey (CRRNJ) Terminal, Liberty State Park.`,
     },
@@ -269,7 +269,7 @@ export const newsItems: NewsItem[] = [
         children: <>The Embankment Coalition observed Preservation Month with two presentations on rail and local history by Bennett Levin. Bennett is a retired professional engineer and former Commissioner, Department of Licenses and Inspections for the City of Philadelphia, as well as a former member of the Historic Preservation Commission there, among other pursuits. A rail line preservationist and founder of a company that rebuilds and restores locomotives, Bennett acquired a lifelong interest in all-things-rail through visits to his grandmother's house on 5th Street adjacent to the Harsimus Branch.</>,
     },
     {
-        id: "earth-day",
+        id: "earth-day-2024",
         title: "Earth Day at Jersey City Lincoln Park",
         date: "2024-04-20",
         description: "West Side Avenue Entrance.",

@@ -21,7 +21,7 @@ Short ids replace the `home-section-*` / `about-section-*` ones; the old ids sta
 - [x] Pages: home, about, vision, news, involved, 2024–2026 events, mcnair-eco-art (anchors added), newsletter, and `/og-test` itself (one section per page group); 143 sections. `/now`, `/bot-drawing`, `/embankment-on-my-mind` are single-section pages; `/mayoral-2025` (a past event's page) has no anchors
 - [x] Completeness test (`pages/sections/sections.test.tsx`), and `pnpm sections:sync` to draft registries from rendered pages
 - [x] Verified locally
-- [ ] Deployed
+- [x] Deployed (2026-12-05)
 
 ## Later
 

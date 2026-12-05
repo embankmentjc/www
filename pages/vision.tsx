@@ -9,7 +9,7 @@ import {
 } from "../components/theme";
 import React from "react";
 import { becomeMemberId, donateId, sponsorsId, visionId, volunteerId } from "../components/ids";
-import { H1 } from "@rdub/base/heading";
+import { H1, H2 } from "@rdub/base/heading";
 import { useLocation, useNavigationType } from "react-router-dom";
 import { useSectionSpy } from "use-prms/sections";
 import { VISION_ALIASES, VISION_SECTION_IDS, VISION_SECTION_KEY } from "./vision-sections";
@@ -73,27 +73,33 @@ export default function Body() {
         <p>The Embankment Coalition vision for the Harsimus Branch and its Embankment preserves much of this forest and opens it to Jersey City residents for sensitive reuse. While part of the corridor is reserved for possible future light rail, residents can enjoy, on foot and by bike, a naturally occurring wilderness in their own backyards.</p>
       </ParallaxSection1>
 
-      <ConceptSection id={"light-touch"} title={"Light Touch"} src={"/images/homepage-slides/50p/forest-view.jpeg"} caption={"Credit: Sean A. Gallagher"} pre={<>
+      <ConceptSection id={"light-touch"} title={"Light Touch"} images={[
+        { src: "/images/2026-renders/sm/Blocks_3-6_Forest_Trail_Fall.jpg", lightboxSrc: "/images/2026-renders/Blocks_3-6_Forest_Trail_Fall.jpg", alt: "Visitors on a forest trail in fall", caption: "Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+      ]} pre={<>
         <H1 id="design-concept">Design Concept</H1>
         <hr className="divider bg-mantis" />
       </>}>
         <p>A “light touch” should guide the design of the Harsimus Branch from beginning to end. Design decisions, informed by Secretary of the Interior standards, should preserve the historic integrity of the Embankment while minimizing disturbance to thriving ecosystems. By carefully routing trails and amenities, a light-touch approach reduces damage to existing habitat, limits long-term maintenance needs, and contains development costs—allowing nature and human use to coexist harmoniously.</p>
       </ConceptSection>
 
-      <ConceptSection title={"Continuous Corridor"} src={"/images/VISION-MASTERPLAN.jpg"} caption={"Credit: Sean A. Gallagher"}>
+      <ConceptSection title={"Continuous Corridor"} src={"/images/2025-renders/50p/2025.11.05_Updated_Site Axon_Vignettes_50p.jpg"} alt={"Embankment plan showing meadows, forest, and land bridges"} caption={"Credit: Jake Lefeber and Aaron Teves"}>
         <p>Continuous rail rights-of-way are essential to creating resilient urban green corridors—linking neighborhoods, ecosystems, and transit routes while supporting both environmental and economic vitality. In Jersey City, several historic rail alignments offer a rare opportunity to realize such continuity.</p>
         <p>The Harsimus Branch, a former rail right-of-way stretching from Marin Boulevard in Downtown to Waldo Avenue in the Hilltop area, forms a vital segment of this potential network. Running roughly parallel is the old Erie Railroad right-of-way through the Bergen Arches. A third connection, the River Line trestle over Newark Avenue, could link the two, establishing an uninterrupted corridor across the city.</p>
         <p>The Coalition’s vision depends on preserving this green infrastructure as a foundation for long-term resilience. Together, these connected segments would enable the East Coast Greenway to pass entirely off-road through Jersey City—traveling from Marin Boulevard across the Embankment to Brunswick Street, continuing over Newark Avenue and along Mary Benson Park via existing stanchions, and turning north on the River Line Connector toward the Bergen Arches. Additional trails would branch from this spine, expanding access across the city.</p>
       </ConceptSection>
 
-      <ConceptSection id={"stepping-stones"} title={"Stepping Stone Landscapes"} src={"/images/VISION-LIGHT-TOUCH.jpg"} caption={"Credit: Sean A. Gallagher"}>
+      <ConceptSection id={"public-access"} title={"Harsimus Branch and Embankment Public Access"} src={"/images/VISION-ACCESS.jpg"}>
+        <p>The Coalition is currently in a conceptual design phase for the Harsimus Branch, and many options for public access points will be proposed for public consideration.</p>
+        <p>The goal is to provide, at a minimum, an ADA access point to this public greenway at each neighborhood it borders. There will be a more grand ramp entrance for bikes at each end of the Harsimus Branch and Embankment to continue the East Coast Greeway route to the Hudson River Waterfront Walkway and Bergen Arches. </p>
+      </ConceptSection>
+
+      <ConceptSection id={"stepping-stones"}title={"Stepping Stone Landscapes"} src={"/images/VISION-LIGHT-TOUCH.jpg"} caption={"Credit: Sean A. Gallagher"}>
         <p>Ill-considered land use policies, intensified by climate change, are fragmenting natural habitats worldwide—driving species extinction and accelerating biodiversity loss. Stepping-stone landscapes—small habitat patches positioned close enough to bridge larger ecosystems—help counter this fragmentation by enabling species to move between areas for food, shelter, and migration.</p>
         <p>Former rail corridors offer exceptional opportunities for such wildlife connections. The Harsimus Branch presents a unique challenge and opportunity: it must accommodate development, recreation, and habitat restoration. The Coalition envisions the landscape as a continuous ecological gradient—from development on the easternmost block, to passive recreation, to forest across the central blocks, and again to passive recreation on the western end. Pocket landscapes, acting as ecological stepping stones, will soften the transitions between these uses. This connected network will support species ranging from red-tailed hawks to monarch butterflies—along with the people who care for them.</p>
       </ConceptSection>
 
       <ConceptSection title={"Ecological Path"} images={[
         { src: "/images/2025-renders/50p/2025.10.19_Embankment_Plan_Blocks_50p.jpeg", alt: "Embankment plan showing blocks", caption: "Credit: Jake Lefeber and Aaron Teves" },
-        { src: "/images/2025-renders/50p/2025.11.05_Updated_Site Axon_Vignettes_50p.jpg", alt: "Embankment plan showing ecological zones", caption: "Credit: Jake Lefeber and Aaron Teves" },
       ]}>
         <p>The Coalition’s design concept is grounded in research. In partnership with Rutgers University and the Meadowlands Research Institute, the Embankment’s natural ecology has been studied using advanced imaging technologies from both the ground and air. Rutgers’ analysis maps the productivity of the meadows and forests in detail. Pathways are planned through lower-productivity zones to preserve the ecological health of higher-productivity areas. These paths and observation platforms are designed not only for access but also to help restore surrounding ecosystems—demonstrating a balanced relationship between human infrastructure and natural wilderness.</p>
         <p>Years of research have deepened the Coalition’s understanding of how the Embankment’s vegetation functions as vital green infrastructure. The meadows and forests currently sequester about 120 tons of CO₂ each year while producing 88 tons of oxygen. They also absorb roughly 8.6 million gallons of stormwater annually, easing the burden on city sewers, and reduce local heat island temperatures by 2 to 5 degrees. Removing this vegetation would eliminate these essential ecological services, increasing air pollution, flooding, and heat stress for nearby residents.</p>
@@ -104,45 +110,70 @@ export default function Body() {
         <hr className="divider bg-mantis" />
       </>} images={[
         { src: "/images/2026-renders/sm/Phase_1_Site_Plan.jpg", lightboxSrc: "/images/2026-renders/Phase_1_Site_Plan.jpg", alt: "Phase 1 site plan: Block 1 (Marin Blvd to Grove St) and Block 2 (Grove St to Erie St)", caption: "Phase 1 site plan: Block 1 (Marin Blvd to Grove St) and Block 2 (Grove St to Erie St). Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+        { src: "/images/2026-renders/sm/Block_2_Aerial.jpg", lightboxSrc: "/images/2026-renders/Block_2_Aerial.jpg", alt: "Aerial view of Block 2", caption: "Aerial view of Block 2. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
       ]}>
         <p>Phase 1 will bring the first two blocks of the Embankment Vision to life, establishing a critical connection for the East Coast Greenway through Jersey City. The project is a public-private partnership funded by the Albanese Organization. Its design will serve as the catalyst for the future development of the Embankment.</p>
       </ConceptSection>
 
-      <ConceptSection id={"block-1"} title={"Block 1: Public Plaza, Promenade, and Pedestrian Bridge"} images={[
+      <ConceptSection id={"public-plaza"} title={"Public Plaza"} pre={
+        <H2 id="block-1">Block 1 Design</H2>
+      } images={[
         { src: "/images/2026-renders/sm/Block_1_Entrance_Plaza.jpg", lightboxSrc: "/images/2026-renders/Block_1_Entrance_Plaza.jpg", alt: "Block 1 entrance plaza, with public stairs up to the promenade", caption: "Block 1 entrance plaza, with public stairs up to the promenade. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
-        { src: "/images/2026-renders/sm/Block_1_Promenade.jpg", lightboxSrc: "/images/2026-renders/Block_1_Promenade.jpg", alt: "Block 1’s 30-foot-wide public promenade", caption: "Block 1’s 30-foot-wide public promenade. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
-        { src: "/images/2026-renders/sm/Block_1_Pedestrian_Bridge.jpg", lightboxSrc: "/images/2026-renders/Block_1_Pedestrian_Bridge.jpg", alt: "Mass timber pedestrian bridge over Grove Street, connecting Blocks 1 and 2", caption: "Mass timber pedestrian bridge over Grove Street, connecting Blocks 1 and 2. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
       ]}>
         <p>Block 1 will establish the primary public entrance to the Embankment forest. A public entrance plaza with stairs and an elevator will provide access to a 30-foot-wide public promenade.</p>
+      </ConceptSection>
+
+      <ConceptSection id={"promenade"} title={"Right-of-Way Promenade"} images={[
+        { src: "/images/2026-renders/sm/Block_1_Promenade.jpg", lightboxSrc: "/images/2026-renders/Block_1_Promenade.jpg", alt: "Block 1’s 30-foot-wide public promenade", caption: "Block 1’s 30-foot-wide public promenade. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+      ]}>
         <p>The promenade will connect the entrance plaza to the naturalized forest on Block 2. The promenade’s native trees, grasses, and shrubs will reflect the Embankment’s existing forest ecosystem. Public restrooms will be located near the pedestrian bridge connecting the two blocks.</p>
+      </ConceptSection>
+
+      <ConceptSection id={"mass-timber-bridge"} title={"Mass Timber Bridge"} images={[
+        { src: "/images/2026-renders/sm/Block_1_Pedestrian_Bridge.jpg", lightboxSrc: "/images/2026-renders/Block_1_Pedestrian_Bridge.jpg", alt: "Mass timber pedestrian bridge over Grove Street, connecting Blocks 1 and 2", caption: "Mass timber pedestrian bridge over Grove Street, connecting Blocks 1 and 2. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+        { src: "/images/2026-renders/sm/Block_1_Bridge_Deck.jpg", lightboxSrc: "/images/2026-renders/Block_1_Bridge_Deck.jpg", alt: "Timber boardwalk entering the Block 2 forest", caption: "Timber boardwalk entering the Block 2 forest. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+      ]}>
         <p>The bridge will be constructed from sustainably harvested timber, creating Jersey City’s first mass timber pedestrian bridge.</p>
       </ConceptSection>
 
-      <ConceptSection id={"block-2"} title={"Block 2: Discovery Play, Rest and Research Area, and Field Station"} images={[
-        { src: "/images/2026-renders/sm/Block_2_Boardwalk.jpg", lightboxSrc: "/images/2026-renders/Block_2_Boardwalk.jpg", alt: "Timber boardwalk entering the Block 2 forest", caption: "Timber boardwalk entering the Block 2 forest. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+      <ConceptSection id={"trail"} title={"Trail"} pre={
+        <H2 id="block-2">Block 2 Design</H2>
+      } images={[
+        { src: "/images/2026-renders/sm/Block_2_Boardwalk_Spring.jpg", lightboxSrc: "/images/2026-renders/Block_2_Boardwalk_Spring.jpg", alt: "The Block 2 boardwalk in spring", caption: "The Block 2 boardwalk in spring. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+        { src: "/images/2026-renders/sm/Block_2_Boardwalk_Section.jpg", lightboxSrc: "/images/2026-renders/Block_2_Boardwalk_Section.jpg", alt: "Section drawing: the 7-foot-wide boardwalk, raised above the forest floor between barrier plantings", caption: "Section: the 7-foot-wide boardwalk, raised above the forest floor between barrier plantings. Credit: Sean A. Gallagher" },
       ]}>
         <p>Block 2 will offer visitors opportunities to explore and experience the Embankment’s unique forest and meadow habitats. A continuous timber boardwalk will wind through the landscape, elevated above the forest floor to allow natural vegetation and ecological processes to continue undisturbed.</p>
       </ConceptSection>
 
       <ConceptSection title={"Discovery Play"} images={[
-        { src: "/images/2026-renders/sm/Block_2_Discovery_Play.jpg", lightboxSrc: "/images/2026-renders/Block_2_Discovery_Play.jpg", alt: "Timber play elements among the trees", caption: "Timber play elements among the trees" },
+        { src: "/images/2026-renders/sm/Block_2_Discovery_Play.jpg", lightboxSrc: "/images/2026-renders/Block_2_Discovery_Play.jpg", alt: "Timber play elements among the trees", caption: "Timber play elements among the trees. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+        { src: "/images/2026-renders/sm/Block_2_Play_Trail_Section.jpg", lightboxSrc: "/images/2026-renders/Block_2_Play_Trail_Section.jpg", alt: "Section drawing of the play trail, with barrier plantings and a clean fill cap over the existing soil", caption: "Section B: Play Trail. Credit: Sean A. Gallagher" },
       ]}>
         <p>The first destination along the boardwalk will be a nature-based play area nestled among the trees. Constructed primarily from timber, the play elements will be integrated into the existing forest and connected by natural mulch trails.</p>
       </ConceptSection>
 
-      <ConceptSection id={"rest-and-research"} title={"Rest and Research Area"} images={[
-        { src: "/images/2026-renders/sm/Block_2_Rest_and_Research.jpg", lightboxSrc: "/images/2026-renders/Block_2_Rest_and_Research.jpg", alt: "Rest and Research Area, with seating made from salvaged Embankment stones", caption: "Rest and Research Area, with seating made from salvaged Embankment stones. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
-        { src: "/images/2026-renders/sm/Block_2_Rest_and_Research_Fall.jpg", lightboxSrc: "/images/2026-renders/Block_2_Rest_and_Research_Fall.jpg", alt: "The Rest and Research Area in fall", caption: "The Rest and Research Area in fall. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+      <ConceptSection id={"rest-and-research"} title={"Research & Rest Area"} images={[
+        { src: "/images/2026-renders/sm/Block_2_Rest_and_Research_Fall.jpg", lightboxSrc: "/images/2026-renders/Block_2_Rest_and_Research_Fall.jpg", alt: "Research and Rest Area, with seating made from salvaged Embankment stones", caption: "Research and Rest Area, with seating made from salvaged Embankment stones. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
       ]}>
         <p>Further along the boardwalk, a quiet rest area will provide a place for reflection alongside a dedicated ecological research zone. Rutgers University will continue research into the Embankment ecosystem. Historic stones salvaged from the Embankment walls will be reused as seating, connecting visitors to the site’s industrial past.</p>
       </ConceptSection>
 
       <ConceptSection title={"Field Station"} images={[
         { src: "/images/2026-renders/sm/Block_2_Field_Station.jpg", lightboxSrc: "/images/2026-renders/Block_2_Field_Station.jpg", alt: "The field station at the edge of the Block 2 meadow", caption: "The field station at the edge of the Block 2 meadow. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+      ]}>
+        <p>The final destination along the boardwalk will be the field station, located at the edge of a meadow.</p>
+      </ConceptSection>
+
+      <ConceptSection title={"Educational Programs"} images={[
         { src: "/images/2026-renders/sm/Block_2_Field_Station_Interior.jpg", lightboxSrc: "/images/2026-renders/Block_2_Field_Station_Interior.jpg", alt: "Covered seating inside the field station", caption: "Covered seating inside the field station. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
+      ]}>
+        <p>Designed for environmental observation and education, the station will include a covered seating area for small groups of children and adults.</p>
+      </ConceptSection>
+
+      <ConceptSection title={"Nursery Plantings"} images={[
+        { src: "/images/2026-renders/sm/Block_2_Meadow_Edge_Section.jpg", lightboxSrc: "/images/2026-renders/Block_2_Meadow_Edge_Section.jpg", alt: "Section drawing of the meadow edge, where meadow planting meets barrier plantings and forest", caption: "Section D: Meadow Edge. Credit: Sean A. Gallagher" },
         { src: "/images/2026-renders/sm/Block_2_Field_Station_Planting.jpg", lightboxSrc: "/images/2026-renders/Block_2_Field_Station_Planting.jpg", alt: "The field station’s planting shelves, for propagating native plants", caption: "The field station’s planting shelves, for propagating native plants. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
       ]}>
-        <p>The final destination along the boardwalk will be the field station, located at the edge of a meadow. Designed for environmental observation and education, the station will include a covered seating area for small groups of children and adults.</p>
         <p>Planting shelves at the rear of the station will allow local science classes to propagate native plants from the surrounding forest and meadow. These plants can then be used to maintain and expand the Embankment’s native habitats.</p>
       </ConceptSection>
 
@@ -194,11 +225,6 @@ export default function Body() {
       <ConceptSection title={"Crossroads"} src={"/images/VISION-JCTRAILS.jpg"}>
         <p>The East Coast Greenway will serve when built as a "spine" for a grand network of Hudson County trails - existing, planned, and proposed.</p>
         <p>This network is referred to as Crossroads, a local initiative with the goal of connecting existing industrial rights of way as new walking and biking corridors.  This trail system will allow Jersey City residents and visitors to walk or bike safely around the entire city from every neighborhood along public greenways.  Longer trips will be possible through New Jersey or even to Maine and Florida without the necessity for planes, trains, or automobiles.</p>
-      </ConceptSection>
-
-      <ConceptSection id={"public-access"} title={"Harsimus Branch and Embankment Public Access"} src={"/images/VISION-ACCESS.jpg"}>
-        <p>The Coalition is currently in a conceptual design phase for the Harsimus Branch, and many options for public access points will be proposed for public consideration.</p>
-        <p>The goal is to provide, at a minimum, an ADA access point to this public greenway at each neighborhood it borders. There will be a more grand ramp entrance for bikes at each end of the Harsimus Branch and Embankment to continue the East Coast Greeway route to the Hudson River Waterfront Walkway and Bergen Arches. </p>
       </ConceptSection>
 
       <ParallaxSection2

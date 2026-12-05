@@ -6,7 +6,7 @@ import {
     IconBoxesSection,
     ParallaxSection1, Section
 } from "../components/theme";
-import { becomeMemberId, donateId, signupId, visionId } from "../components/ids";
+import { becomeMemberId, signupId, visionId } from "../components/ids";
 import css from "./index.module.scss"
 import BannerSlider from "../components/banner-slider";
 
@@ -41,39 +41,31 @@ function AnnualMeetingNotice() {
 }
 
 function BannerSlides() {
+    const btns = [
+        { href: "/vision#phase-1", text: "Phase 1 Design", },
+        { href: `/involved#${becomeMemberId}`, text: "Become a Member", },
+    ]
     const slides = [
         {
             img: "/images/HOME-SLIDER1.jpg",
             alt: "View of Embankment walls and greenery",
             title: "Welcome to the Harsimus Branch and Embankment",
             subtitle: "The Future of Green Infrastructure in Jersey City",
-            btns: [
-                { href: "/now", text: "Embankment NOW", },
-                { href: "/vision", text: "Explore Our Vision", },
-                { href: "https://youtu.be/qxAHqzLqnoo", text: "Watch Video", },
-            ]
+            btns,
         },
         {
-            img: "/images/homepage-slides/50p/bridge-ramp.jpeg",
-            alt: "Rendering - accessible ramp entrance to the Embankment land bridge",
+            img: "/images/2026-renders/Blocks_3-6_Forest_Trail_Fall.jpg",
+            alt: "Rendering - visitors on the Embankment forest trail in fall",
             title: "Historic Structure and a Natural Forest",
             subtitle: "A Green Corridor Unique to Jersey City",
-            btns: [
-                { href: "/now", text: "Embankment NOW", },
-                { href: "#home-section-what", text: "Learn More", },
-                { href: `/involved#${donateId}`, text: "Donate", },
-            ]
+            btns,
         },
         {
-            img: "/images/homepage-slides/50p/forest-view.jpeg",
-            alt: "Rendering - people walking on the Embankment",
+            img: "/images/2026-renders/Block_2_Field_Station_Planting.jpg",
+            alt: "Rendering - children at the Block 2 field station",
             title: "Our Vision",
             subtitle: "Preserve, Restore, Activate",
-            btns: [
-                { href: "/now", text: "Embankment NOW", },
-                { href: "https://youtu.be/qxAHqzLqnoo", text: "Watch Video", },
-                { href: `/involved#${becomeMemberId}`, text: "Become a Member", },
-            ]
+            btns,
         }
     ]
 

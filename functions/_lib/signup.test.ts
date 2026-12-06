@@ -141,6 +141,21 @@ describe("handleSignup", () => {
         expect(updates.map(u => u.args)).toEqual([["created", null, 42]])
     })
 
+    it("records the submission and skips Constant Contact when `SIGNUP_CC` is off (the preview Worker)", async () => {
+        const fetch = vi.fn()
+        vi.stubGlobal("fetch", fetch)
+        const db = fakeDb()
+        const res = await handleSignup(post({ email: "a@b.co", name: "Katy" }), { DB: db, SIGNUP_CC: "off" })
+
+        expect(await res.text()).toBe(MF.success)
+        expect(fetch.mock.calls).toEqual([])
+        // The INSERT's first arg is its timestamp.
+        expect(db.calls.map(c => [c.sql.split(" ")[0], c.sql.startsWith("INSERT") ? c.args.slice(1) : c.args])).toEqual([
+            ["INSERT", ["a@b.co", "Katy", null, null, null, "/api/signup"]],
+            ["UPDATE", ["skipped", null, 42]],
+        ])
+    })
+
     it("records the path the submission arrived on", async () => {
         okCc()
         const e = env()

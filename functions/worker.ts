@@ -4,12 +4,12 @@
  */
 
 import type { CcEnv } from "./_lib/cc"
-import { handleSignup } from "./_lib/signup"
+import { handleSignup, type SignupEnv } from "./_lib/signup"
 import { sectionMeta, stampMeta } from "./_lib/sectionOg"
 import { pageSections } from "../pages/sections"
 import { handleIntakeEmail, type IntakeEnv } from "./api/intake/email"
 
-type Env = CcEnv & IntakeEnv & { ASSETS: Fetcher }
+type Env = CcEnv & SignupEnv & IntakeEnv & { ASSETS: Fetcher }
 
 export default {
     async fetch(request, env): Promise<Response> {

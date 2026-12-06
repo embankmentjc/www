@@ -13,9 +13,11 @@ This is the website for the Embankment Preservation Coalition, a Jersey City org
 
 Worker `epc-www` in the EPC Cloudflare account serves `embankment.org`, `www.` and `dev.` (custom domains in `wrangler.jsonc` `routes`; `dev.` is just another name for prod) and https://epc-www.ryan-b49.workers.dev. Entry `functions/worker.ts`. Cutover history: `specs/done/cf-migration.md`.
 
-**Important**: Always ask before building or deploying. Pushing to `main` deploys.
+**Important**: Always ask before building or deploying. Pushing `main` to the public repo (`e`) deploys.
 
-- **Workers Builds** (GitHub `embankmentjc/www`): pushes to `main` run `pnpm run build:cf` and deploy; other branches get preview URLs (use these for testing changes before merging)
+- **Two repos**: work happens in the private `embankmentjc/www-dev` (remote `d`; every branch). The public `embankmentjc/www` (remote `e`) gets only `main`, the exact same commits, pushed when they go live: it is the source of the live site
+- **Workers Builds, prod** (`epc-www`, from `www`): pushes to `main` run `pnpm run build:cf` and `npx wrangler deploy`; no branch builds
+- **Workers Builds, previews** (`epc-www-preview`, from `www-dev`): every branch, deployed with `--env preview` (`wrangler.jsonc` `env.preview`): no custom domains, its own D1 `epc-preview`, and `SIGNUP_CC = "off"` (signups are recorded, never sent to Constant Contact). `main` is at https://epc-www-preview.ryan-b49.workers.dev, other branches at `<branch>-epc-www-preview.ryan-b49.workers.dev`
 - **Static assets** from `out-cf/`; the Worker runs first only for `/api/*` (signup, intake) and `/vision` (per-section OG stamping). Everything in `public/` is copied into `out-cf/` and publicly served, dotfiles included: never put credentials there. Paths with no page get `404.html` with a 404 status (`not_found_handling: "404-page"`), which renders `pages/not-found.tsx`; new routes must be added to `scripts/generate-static-pages.sh` or they'll 404 on direct load
 - **D1** `epc`: `signups` (every form submission) and `cc_tokens` (the Worker's Constant Contact token chain). Secrets `CC_CLIENT_ID`/`CC_CLIENT_SECRET`/`CC_LIST_ID` via `wrangler secret put`
 - **DNS**: Cloudflare zone `embankment.org` (moved from Turbify 2026-11-25); mail is still Turbify/Yahoo MX
@@ -23,7 +25,7 @@ Worker `epc-www` in the EPC Cloudflare account serves `embankment.org`, `www.` a
 ```bash
 pnpm build               # = pnpm build:cf: Vite build to out-cf/, then per-route HTML shells + OG tags
 pnpm cf:dev              # wrangler dev, port 8560 (Worker + local D1)
-pnpm cf:deploy-preview   # build + upload a version under the `preview` alias
+pnpm cf:deploy-preview   # build + upload an `epc-www-preview` version under the `preview` alias
 pnpm cf:deploy           # build + wrangler deploy (prod; normally Workers Builds does this)
 ```
 
@@ -156,12 +158,11 @@ npm run dev  # Start Vite dev server
 ```
 
 ### OG Metadata Testing
-Push a branch and open `/og-test` on its Workers Builds preview URL, or run `pnpm cf:dev` and visit http://localhost:8560/og-test.
+Push a branch to `d` (`www-dev`) and open `/og-test` on its preview URL, or run `pnpm cf:dev` and visit http://localhost:8560/og-test.
 
 ### Form Testing
-`pnpm cf:dev` (local D1) or a branch preview. Check:
-- Constant Contact contact list (`./epc cc list -t` for test contacts; `./epc cc delete -t` to clean up)
-- D1 `signups`: `npx wrangler d1 execute epc --remote --command "select * from signups order by id desc limit 5"`
+- **Previews** (`epc-www-preview`) record signups in D1 `epc-preview` with `cc_status = 'skipped'`, never touching Constant Contact: `npx wrangler d1 execute DB --env preview --remote --command "select * from signups order by id desc limit 5"`
+- **Constant Contact** itself is only reachable from prod or `pnpm cf:dev` with CC secrets: check `./epc cc list -t` (test contacts; `./epc cc delete -t` to clean up) and prod D1 `npx wrangler d1 execute epc --remote --command "select * from signups order by id desc limit 5"`
 
 ## Resources
 

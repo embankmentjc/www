@@ -5,7 +5,10 @@
  * components/signup-form.tsx needs no special case per backend.
  */
 
-import { addContact, type CcEnv, type Contact } from "./cc"
+import { addContact, type CcEnv, type CcResult, type Contact } from "./cc"
+
+/** `SIGNUP_CC = "off"` (the preview Worker, `epc-www-preview`): record to D1 only, never call Constant Contact. */
+export type SignupEnv = Partial<CcEnv> & { SIGNUP_CC?: string }
 
 export const MF = {
     success: "MF000",
@@ -49,9 +52,16 @@ function configured(env: Partial<CcEnv>): env is CcEnv {
     return Boolean(env.DB && env.CC_CLIENT_ID && env.CC_CLIENT_SECRET && env.CC_LIST_ID)
 }
 
-export async function handleSignup(request: Request, env: Partial<CcEnv>): Promise<Response> {
+/** Where a recorded contact goes next: Constant Contact, nowhere (`SIGNUP_CC = "off"`), or `null` if misconfigured. */
+function sender(env: SignupEnv): ((c: Contact) => Promise<CcResult>) | null {
+    if (env.SIGNUP_CC === "off") return async () => ({ ok: true, action: "skipped" })
+    return configured(env) ? c => addContact(env, c) : null
+}
+
+export async function handleSignup(request: Request, env: SignupEnv): Promise<Response> {
     if (request.method !== "POST") return text(MF.notPost)
-    if (!configured(env)) {
+    const send = sender(env)
+    if (!env.DB || !send) {
         console.error("signup: missing D1 binding or CC_* secrets")
         return text(MF.misconfigured)
     }
@@ -90,9 +100,9 @@ export async function handleSignup(request: Request, env: Partial<CcEnv>): Promi
         console.error(`signup: D1 insert failed: ${e}`)
     }
 
-    let result: Awaited<ReturnType<typeof addContact>>
+    let result: CcResult
     try {
-        result = await addContact(env, contact)
+        result = await send(contact)
     } catch (e) {
         console.error(`signup: CC call threw: ${e}`)
         result = { ok: false, error: "API_FAILED", detail: String(e) }

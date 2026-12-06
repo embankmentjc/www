@@ -48,5 +48,21 @@
     }
   ],
   "observability": { "enabled": true },
-  "preview_urls": true
+  "preview_urls": true,
+  "env": {
+    // Worker `epc-www-preview`: Workers Builds from the private `embankmentjc/www-dev`, every branch. No custom
+    // domains, its own D1, no Constant Contact (signups are recorded only).
+    "preview": {
+      "routes": [],
+      "vars": { "SIGNUP_CC": "off" },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "epc-preview",
+          "database_id": "eaf2b425-4a03-4e89-a38d-43459f8f4b66",
+          "migrations_dir": "migrations"
+        }
+      ]
+    }
+  }
 }

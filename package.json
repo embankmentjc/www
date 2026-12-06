@@ -11,7 +11,7 @@
     "test:watch": "vitest",
     "cf:dev": "wrangler dev --port 8560",
     "cf:deploy": "npm run build:cf && wrangler deploy",
-    "cf:deploy-preview": "npm run build:cf && wrangler versions upload --preview-alias preview",
+    "cf:deploy-preview": "npm run build:cf && wrangler versions upload --env preview --preview-alias preview",
     "build:cf": "vite build --outDir out-cf && scripts/generate-static-pages.sh out-cf && node scripts/inject-og-tags.cjs out-cf",
     "og:sections": "scripts/section-og.py",
     "sections:sync": "scripts/sections-sync.sh"

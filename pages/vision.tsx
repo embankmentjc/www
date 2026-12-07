@@ -153,12 +153,12 @@ export default function Body() {
 
       <ConceptSection title={"Educational Programs"} images={[
         { src: "/images/2026-renders/sm/Block_2_Field_Station_Interior.jpg", lightboxSrc: "/images/2026-renders/Block_2_Field_Station_Interior.jpg", alt: "Covered seating inside the field station", caption: "Covered seating inside the field station. Credit: Jake Lefeber" },
+        { src: "/images/2026-renders/sm/Block_2_Meadow_Edge_Section.jpg", lightboxSrc: "/images/2026-renders/Block_2_Meadow_Edge_Section.jpg", alt: "Section drawing of the meadow edge, where meadow planting meets barrier plantings and forest", caption: "Section D: Meadow Edge. Credit: Sean A. Gallagher" },
       ]}>
         <p>Designed for environmental observation and education, the station will include a covered seating area for small groups of children and adults.</p>
       </ConceptSection>
 
       <ConceptSection title={"Nursery Plantings"} images={[
-        { src: "/images/2026-renders/sm/Block_2_Meadow_Edge_Section.jpg", lightboxSrc: "/images/2026-renders/Block_2_Meadow_Edge_Section.jpg", alt: "Section drawing of the meadow edge, where meadow planting meets barrier plantings and forest", caption: "Section D: Meadow Edge. Credit: Sean A. Gallagher" },
         { src: "/images/2026-renders/sm/Block_2_Field_Station_Planting.jpg", lightboxSrc: "/images/2026-renders/Block_2_Field_Station_Planting.jpg", alt: "The field station’s planting shelves, for propagating native plants", caption: "The field station’s planting shelves, for propagating native plants. Credit: Jake Lefeber" },
       ]}>
         <p>Planting shelves at the rear of the station will allow local science classes to propagate native plants from the surrounding forest and meadow. These plants can then be used to maintain and expand the Embankment’s native habitats.</p>
@@ -168,8 +168,8 @@ export default function Body() {
         <H1 id="future-phases">Future Phases: Blocks 3–6</H1>
         <hr className="divider bg-mantis" />
       </>} images={[
-        { src: "/images/2026-renders/sm/Blocks_3-6_Forest_Trail.jpg", lightboxSrc: "/images/2026-renders/Blocks_3-6_Forest_Trail.jpg", alt: "Forest Conservation Trail through Blocks 3–6", caption: "Forest Conservation Trail through Blocks 3–6. Credit: Jake Lefeber, Aaron Teves and Sean A. Gallagher" },
-        { src: "/images/2026-renders/sm/Blocks_3-6_Forest_Trail_Fall.jpg", lightboxSrc: "/images/2026-renders/Blocks_3-6_Forest_Trail_Fall.jpg", alt: "The Forest Conservation Trail in fall", caption: "The Forest Conservation Trail in fall. Credit: Sean A. Gallagher" },
+        { src: "/images/2026-renders/sm/Embankment_Landscapes_Axon_Sketch.jpg", lightboxSrc: "/images/2026-renders/Embankment_Landscapes_Axon_Sketch.jpg", alt: "Sketch of the Embankment’s blocks from the Marin Bridge to the Newark Bridge: meadow and recreation area, protected forest and trail, and meadow and education areas", caption: "The Embankment’s landscapes, from the Marin Bridge to the Newark Bridge. Credit: Sean A. Gallagher" },
+        { src: "/images/2026-renders/sm/Blocks_3-6_Forest_Trail_Spring.jpg", lightboxSrc: "/images/2026-renders/Blocks_3-6_Forest_Trail_Spring.jpg", alt: "Visitors on the Forest Conservation Trail among redbud and dogwood in bloom", caption: "The Forest Conservation Trail in spring. Credit: Sean A. Gallagher" },
       ]}>
         <p>The Coalition envisions Blocks 3 through 6 as protected forest landscapes focused on habitat conservation and passive public recreation.</p>
         <p>A winding trail will allow visitors to experience the forest while minimizing disturbance to its natural ecology. Along the way, visitors will encounter places to pause, observe wildlife, and experience the changing light, birdsong, and forest canopy, offering a quiet refuge from the surrounding city.</p>

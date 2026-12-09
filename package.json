@@ -44,7 +44,7 @@
     "react-scroll-parallax": "^3.5.0",
     "sass": "^1.66.1",
     "swiper": "^12.0.2",
-    "use-prms": "github:runsascoded/use-prms#bb731063bf4202c0501e9c3d6fdada0817f699a4",
+    "use-prms": "https://github.com/runsascoded/use-prms#9f401bc19fcd3313062d6c55d0d91c8257295b20",
     "yet-another-react-lightbox": "^3.25.0"
   }
 }

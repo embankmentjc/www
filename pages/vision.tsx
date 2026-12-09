@@ -9,6 +9,7 @@ import {
 } from "../components/theme";
 import React from "react";
 import { becomeMemberId, donateId, sponsorsId, visionId, volunteerId } from "../components/ids";
+import A from "../src/components/A";
 import { H1, H2 } from "@rdub/base/heading";
 
 export const ogMetadata = {
@@ -277,9 +278,9 @@ export default function Body() {
       <section className="section section-66 section-sm-98">
         <div className="container">
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '15px', justifyContent: 'center' }}>
-            <a className="btn btn-primary btn-lg" href={`/involved#${donateId}`}>Donate</a>
-            <a className="btn btn-primary btn-lg" href={`/involved#${volunteerId}`}>Volunteer</a>
-            <a className="btn btn-primary btn-lg" href={`/involved#${sponsorsId}`}>Sponsor</a>
+            <A className="btn btn-primary btn-lg" href={`/involved#${donateId}`}>Donate</A>
+            <A className="btn btn-primary btn-lg" href={`/involved#${volunteerId}`}>Volunteer</A>
+            <A className="btn btn-primary btn-lg" href={`/involved#${sponsorsId}`}>Sponsor</A>
           </div>
         </div>
       </section>

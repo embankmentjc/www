@@ -30,16 +30,16 @@ export default function Body() {
                             Join the community effort to protect, restore, and activate the historic Sixth Street Embankment and its urban forest. Below are ways to act NOW to support this beautiful green space for our community!
                             <div>
                             <ul>
-                                <li><span className={css.step}>STEP 1:</span> <a href={`/involved#${becomeMemberId}`}>BECOME A MEMBER</a></li>
+                                <li><span className={css.step}>STEP 1:</span> <A href={`/involved#${becomeMemberId}`}>BECOME A MEMBER</A></li>
                                 <li><span className={css.step}>STEP 2:</span> <A href={"https://www.instagram.com/jerseycityembankment/"}>SPREAD THE WORD</A></li>
-                                <li><span className={css.step}>STEP 3:</span> <a href={`/involved#${donateId}`}>DONATE</a></li>
+                                <li><span className={css.step}>STEP 3:</span> <A href={`/involved#${donateId}`}>DONATE</A></li>
                             </ul>
                             </div>
                         </div>
                         <div className={css.steps}>
-                            <p><span className={css.bold}>BECOME A MEMBER:</span> Support the cause by becoming a member of the Embankment Preservation Coalition (click <a href={`/involved#${becomeMemberId}`}>here</a> to become a member)</p>
+                            <p><span className={css.bold}>BECOME A MEMBER:</span> Support the cause by becoming a member of the Embankment Preservation Coalition (click <A href={`/involved#${becomeMemberId}`}>here</A> to become a member)</p>
                             <p><span className={css.bold}>SPREAD THE WORD:</span> Tell your friends, family and networks about the rail corridor's history and its potential as a community green space (follow us on <A href={"https://www.instagram.com/jerseycityembankment/"}>Instagram</A>, #EmbankmentNow)</p>
-                            <p><span className={css.bold}>DONATE:</span> Sustain our efforts by making a tax-deductible contribution or by donating your time and talents (click <a href={`/involved#${donateId}`}>here</a> to make a donation)</p>
+                            <p><span className={css.bold}>DONATE:</span> Sustain our efforts by making a tax-deductible contribution or by donating your time and talents (click <A href={`/involved#${donateId}`}>here</A> to make a donation)</p>
                         </div>
                     </div>
                 </div>

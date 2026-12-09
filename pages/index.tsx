@@ -7,6 +7,7 @@ import {
     ParallaxSection1, Section
 } from "../components/theme";
 import { becomeMemberId, signupId, visionId } from "../components/ids";
+import A from "../src/components/A";
 import css from "./index.module.scss"
 import BannerSlider from "../components/banner-slider";
 
@@ -34,7 +35,7 @@ function AnnualMeetingNotice() {
                         <a href="https://www.google.com/maps/search/?api=1&query=Grace+Church+Van+Vorst+39+Erie+Street+Jersey+City" target="_blank" rel="noopener">39 Erie Street (entrance on 2nd Street), Jersey City</a>
                     </p>
                 </div>
-                <a className={css.noticeButton} href={`/involved#${signupId}`}>Get our updates!</a>
+                <A className={css.noticeButton} href={`/involved#${signupId}`}>Get our updates!</A>
             </div>
         </section>
     )
@@ -200,7 +201,7 @@ export default function Body() {
                 className={css.embankmentNow}
                 chevron={false}
             >
-                <p className={css.subtitle}>Click <a href={"/now"}>HERE</a> to help us make <a href={`/vision#${visionId}`}>the Embankment vision</a> a reality.</p>
+                <p className={css.subtitle}>Click <a href={"/now"}>HERE</a> to help us make <A href={`/vision#${visionId}`}>the Embankment vision</A> a reality.</p>
             </GradientHeader>
             <ConceptSections/>
             <ParallaxSection1 img={"/images/HOME-BOTTOM.jpg"}/>

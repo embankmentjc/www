@@ -1,5 +1,6 @@
 import { registerUrl } from "./modal";
 import { signupId, visionId } from "./ids";
+import A from "../src/components/A";
 import React, { ReactNode } from "react";
 import { MailTo } from "./mailto";
 
@@ -69,7 +70,7 @@ export const newsItems: NewsItem[] = [
         alt: "Render of the Forest Conservation Trail in fall",
         href: "/vision#phase-1",
         children: <>
-            <p>The Embankment Coalition marked its 28th anniversary with a well-attended Annual Members Meeting at Grace Church Van Vorst. Our volunteer design team presented designs for the first two blocks of park and trail, <a href={"/vision#phase-1"}>Phase 1</a>, planned for construction in 2027, including new fall renders. We outlined the steps ahead as the Coalition transitions to a conservancy for the long-envisioned park and trail, and celebrated the community that brought us this far.</p>
+            <p>The Embankment Coalition marked its 28th anniversary with a well-attended Annual Members Meeting at Grace Church Van Vorst. Our volunteer design team presented designs for the first two blocks of park and trail, <A href={"/vision#phase-1"}>Phase 1</A>, planned for construction in 2027, including new fall renders. We outlined the steps ahead as the Coalition transitions to a conservancy for the long-envisioned park and trail, and celebrated the community that brought us this far.</p>
             <p><a target={"_blank"} href={flickrAnnualMtng2026}><strong>See photos from the meeting</strong></a> (Lenny Spiro)</p>
         </>,
     },
@@ -295,7 +296,7 @@ export const newsItems: NewsItem[] = [
                 <li>Designing Our Future</li>
                 <li>What you can do to help</li>
             </ul>
-            <p><a href={`/involved#${signupId}`}><strong>Sign up for our email list</strong></a> to stay informed.</p>
+            <p><A href={`/involved#${signupId}`}><strong>Sign up for our email list</strong></A> to stay informed.</p>
         </>
     },
     {
@@ -325,7 +326,7 @@ export const newsItems: NewsItem[] = [
                 The Embankment Coalition has worked tirelessly to preserve the Harsimus Branch & Embankment
                 in Jersey City for historically compatible uses of open space, trail, and future light rail. Now we need your help!
             </p>
-            <p><a href={`/involved#${signupId}`}><strong>Sign up for our email list</strong></a> to stay informed.</p>
+            <p><A href={`/involved#${signupId}`}><strong>Sign up for our email list</strong></A> to stay informed.</p>
         </>)
     },
     {
@@ -375,7 +376,7 @@ export const newsItems: NewsItem[] = [
         src: "/images/sept-7-redevelopment-mtng.jpeg", alt: "Embankment community meeting flyer",
         href: "https://us02web.zoom.us/webinar/register/WN_P_MasqhtR0mTH5X30yCkcQ",
         children: (<>
-            <p>Support <a href={`/vision#${visionId}`}>the Embankment Coalition's <strong>"light touch" vision</strong></a> for treatment of the Harsimus BranchEmbankment at an upcoming Jersey City Planning Department meeting,Wednesday, Sept. 7, 6:30-8:30 pm. <a href="https://us02web.zoom.us/webinar/register/WN_P_MasqhtR0mTH5X30yCkcQ" target="_blank"><strong>Register here.</strong></a></p>
+            <p>Support <A href={`/vision#${visionId}`}>the Embankment Coalition's <strong>"light touch" vision</strong></A> for treatment of the Harsimus BranchEmbankment at an upcoming Jersey City Planning Department meeting,Wednesday, Sept. 7, 6:30-8:30 pm. <a href="https://us02web.zoom.us/webinar/register/WN_P_MasqhtR0mTH5X30yCkcQ" target="_blank"><strong>Register here.</strong></a></p>
             <p>City Planners will be rolling out an Embankment Redevelopment Plan focused on the open space of Blocks 2-8 of the Embankment property from the west side of Manila Avenue to beyond Newark Avenue near the Turnpike Extension. Help ensure that the future for the Embankment is historic preservation, conservation of what has become an ecological corridor, and connectivity of neighborhoods to a regional carbon-free transportation network.</p>
         </>)
     },

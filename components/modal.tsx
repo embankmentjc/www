@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import css from "./modal.module.scss"
 import { signupId } from "./ids";
+import A from "../src/components/A";
 
 export const id = "20251112-council-mtng"
 export const registerUrl = "mailto:embankmentjc@gmail.com?subject=City%20Council%20Meeting%20Inquiry"
@@ -59,7 +60,7 @@ export function Modal() {
                             <li>City Hall, 280 Grove Street, Jersey City</li>
                         </ul>
                         <p><strong>City Council Vote on Settlement, PILOT & IZO Amendment</strong></p>
-                        <p><a href={`/involved#${signupId}`}><strong>Sign up for our email list</strong></a> to stay informed.</p>
+                        <p><A href={`/involved#${signupId}`}><strong>Sign up for our email list</strong></A> to stay informed.</p>
                     </div>
                     <div className="modal-body" onBlur={() => console.log("blur!")}>
                         <div className="group group-xl offset-top-30">

@@ -74,7 +74,7 @@ function UsefulLinks() {
                         <li><a href="/vision">Our Vision</a></li>
                         <li><a href="/involved">Get Involved</a></li>
                         <li><a href="/news">News + Events</a></li>
-                        <li><a href={`/involved#${donateId}`}>Donate</a></li>
+                        <li><A href={`/involved#${donateId}`}>Donate</A></li>
                         <li><a href="mailto:embankmentJC@gmail.com">Contact Us</a></li>
                     </ul>
                 </div>
@@ -86,7 +86,7 @@ function UsefulLinks() {
 function LatestNews() {
     return (
         <div className="col-sm-7 text-sm-left col-lg-4 col-xl-3">
-            <h6 className="text-uppercase text-spacing-60"><a href={`/news#${newsId}`}>Latest news</a></h6>
+            <h6 className="text-uppercase text-spacing-60"><A href={`/news#${newsId}`}>Latest news</A></h6>
             {
                 newsItems.slice(0, 3).map((item, i) => (
                     <PostWidget key={i} date={item.date}>

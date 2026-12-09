@@ -208,7 +208,7 @@ export default function Body() {
             <Banner id={"contact"} title={"Get in Touch"} icon={"email"} />
             <Connect />
             <ParallaxSection1
-                title={<a href={`/involved#${becomeMemberId}`}>Become a Member!</a>}
+                title={<A href={`/involved#${becomeMemberId}`}>Become a Member!</A>}
                 img={"/images/HOME-SLIDER1.jpg"}
             />
         </Page>

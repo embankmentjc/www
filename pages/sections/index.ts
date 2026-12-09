@@ -78,15 +78,3 @@ export const sectionOgImage = (page: PageSections, id: string) => `/images/og/${
 
 /** A section's shareable link, relative to the site root. */
 export const sectionHref = (page: PageSections, id: string) => `${page.path}?${SECTION_KEY}=${id}`
-
-/** `href` (resolved against `base`) as a section link (`<path>?s=<id>`), when it's a same-origin `#id` link naming a
- * section (or alias) of a page with sections; else null. */
-export function sectionLink(href: string, base: string): string | null {
-  const url = new URL(href, base)
-  if (url.origin !== new URL(base).origin || !url.hash) return null
-  const page = pageSections(url.pathname)
-  if (!page) return null
-  const frag = decodeURIComponent(url.hash.slice(1))
-  const id = page.aliases[frag] ?? frag
-  return page.ids.includes(id) ? sectionHref(page, id) : null
-}

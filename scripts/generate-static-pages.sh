@@ -21,6 +21,7 @@ ROUTES=(
   mcnair-eco-art
   bot-drawing
   og-test
+  privacy
 )
 
 for route in "${ROUTES[@]}"; do

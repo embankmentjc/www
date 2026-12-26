@@ -76,6 +76,7 @@ function UsefulLinks() {
                         <li><a href="/news">News + Events</a></li>
                         <li><A href={`/involved#${donateId}`}>Donate</A></li>
                         <li><a href="mailto:embankmentJC@gmail.com">Contact Us</a></li>
+                        <li><a href="/privacy">Privacy</a></li>
                     </ul>
                 </div>
             </div>
